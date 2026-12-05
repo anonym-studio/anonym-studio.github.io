@@ -1,0 +1,119 @@
+/* C23 公式サイト。アプリの起動画面（緑の端末表示）に合わせる。 */
+:root {
+  color-scheme: dark;
+  --bg: #000;
+  --ink: #d9ffe4;
+  --dim: #8fbc9d;
+  --green: #38ff70;
+  --line: rgba(56, 255, 112, .35);
+  --cyan: #2ee0f5;
+  --red: #ff3847;
+  --mono: Menlo, ui-monospace, SFMono-Regular, Consolas, "Hiragino Kaku Gothic ProN", "Noto Sans JP", monospace;
+  --sans: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.8; overflow-wrap: break-word; }
+img, video { max-width: 100%; height: auto; display: block; }
+figure { margin: 0; }
+a { color: var(--green); text-underline-offset: .25em; }
+:focus-visible { outline: 3px solid var(--cyan); outline-offset: 3px; }
+h1, h2, h3 { font-family: var(--mono); line-height: 1.5; margin: 0; text-wrap: balance; word-break: auto-phrase; }
+.wrap { width: min(68rem, 100% - 2.5rem); margin-inline: auto; }
+
+/* 言語。JavaScript がない場合は両方を表示する。 */
+html.js[lang="ja"] .en, html.js[lang="en"] .ja { display: none !important; }
+html:not(.js) .lang { display: none; }
+
+.top { position: sticky; top: 0; z-index: 20; background: var(--bg); border-bottom: 1px solid var(--line); }
+.top .wrap { display: flex; align-items: center; gap: 1.5rem; min-height: 3.5rem; }
+.brand { margin-right: auto; display: flex; }
+.brand img { height: 1.5rem; width: auto; }
+.top nav { display: flex; gap: 1.5rem; font-size: .875rem; }
+.top nav a { color: var(--ink); text-decoration: none; }
+.top nav a:hover, .top nav a[aria-current] { color: var(--green); }
+.lang { background: none; border: 1px solid var(--line); color: var(--ink); font: inherit; font-size: .8125rem; line-height: 1.6; padding: .2rem .75rem; cursor: pointer; }
+.lang:hover { border-color: var(--green); }
+
+.hero { padding: clamp(3rem, 7vw, 5.5rem) 0; }
+.hero .wrap { display: grid; gap: 3rem; align-items: center; }
+.logo { width: min(100%, 26rem); margin-bottom: 2.5rem; }
+h1 { font-size: clamp(1.375rem, 3vw, 2rem); }
+.lead { max-width: 33em; margin: 1.25rem 0 0; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; align-items: center; margin: 2rem 0 0; }
+.button { display: inline-block; border: 1px solid var(--green); padding: .7rem 1.5rem; font-family: var(--mono); font-size: .9375rem; font-weight: 700; text-decoration: none; }
+.button.primary { background: var(--green); color: #000; }
+.button:hover { text-decoration: underline; }
+.status { display: inline-block; margin: 1.5rem 0 0; border: 1px solid var(--line); padding: .35rem .9rem; font-size: .875rem; }
+.player { width: min(100%, 18rem); margin-inline: auto; }
+.player video { width: 100%; aspect-ratio: 540 / 1170; border: 1px solid var(--line); background: #000; }
+.player figcaption { margin-top: .75rem; font-size: .8125rem; color: var(--dim); }
+
+section.block { padding: clamp(3.5rem, 7vw, 6rem) 0; border-top: 1px solid var(--line); }
+section.block h2 { font-size: clamp(1.25rem, 2.6vw, 1.75rem); margin-bottom: 1rem; }
+.intro { max-width: 36em; margin: 0 0 2.5rem; color: var(--dim); }
+
+.ideas { display: grid; gap: 2.5rem; }
+.ideas h3 { font-size: 1rem; color: var(--green); margin-bottom: .5rem; }
+.ideas p { margin: 0; max-width: 34em; }
+
+.states { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr)); gap: 2rem 1rem; list-style: none; margin: 0; padding: 0; }
+.states img { width: 100%; border: 1px solid var(--line); }
+.states h3 { font-size: .9375rem; margin: .75rem 0 .25rem; }
+.states p { margin: 0; font-size: .8125rem; line-height: 1.7; color: var(--dim); }
+.anomaly { margin: 2.5rem 0 0; border: 1px solid var(--red); padding: 1.25rem; max-width: 46rem; }
+.anomaly h3 { font-size: 1rem; color: var(--red); margin-bottom: .35rem; }
+.anomaly p { margin: 0; }
+
+table { width: 100%; border-collapse: collapse; font-size: .9375rem; }
+th, td { text-align: left; vertical-align: top; padding: .8rem 1rem .8rem 0; border-top: 1px solid var(--line); }
+th { width: 34%; font-family: var(--mono); font-size: .875rem; color: var(--green); }
+
+.facts { margin: 0; max-width: 46rem; }
+.facts div { display: grid; grid-template-columns: 7rem 1fr; gap: 1rem; padding: .8rem 0; border-top: 1px solid var(--line); }
+.facts dt { color: var(--dim); }
+.facts dd { margin: 0; }
+
+.support-grid { display: grid; gap: 3rem; }
+.support-grid h3 { font-size: 1rem; margin-bottom: .75rem; }
+.support-grid p { margin: 0 0 1rem; }
+.mail { font-family: var(--mono); overflow-wrap: anywhere; }
+details { border-top: 1px solid var(--line); }
+details:last-of-type { border-bottom: 1px solid var(--line); }
+summary { cursor: pointer; padding: 1rem 0; font-weight: 700; }
+details p { color: var(--dim); }
+
+.page { padding: 3rem 0 5rem; }
+.prose { max-width: 46rem; }
+.prose h1 { margin-bottom: 1rem; }
+.prose h2 { font-size: 1.2rem; margin: 3rem 0 1rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.prose h3 { font-size: 1rem; margin: 2rem 0 .5rem; }
+.prose li { margin: .25rem 0; }
+.prose kbd { font-family: var(--mono); font-size: .875em; border: 1px solid var(--line); padding: 0 .35rem; white-space: nowrap; }
+.toc { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0; margin: 2rem 0 0; font-size: .875rem; }
+.toc a { display: block; border: 1px solid var(--line); padding: .25rem .8rem; text-decoration: none; }
+.shots { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(45%, 10rem), 1fr)); gap: 1rem; margin: 1.5rem 0; }
+.shots img { width: 100%; border: 1px solid var(--line); }
+.shot { width: min(100%, 15rem); margin: 1.5rem 0; border: 1px solid var(--line); }
+
+footer { border-top: 1px solid var(--line); padding: 2rem 0 3rem; font-size: .8125rem; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
+footer .wrap > :first-child { margin-right: auto; color: var(--dim); }
+
+@media (min-width: 52rem) {
+  .hero .wrap { grid-template-columns: minmax(0, 1fr) 18rem; gap: 5rem; }
+  .ideas { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .states { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .anomaly { max-width: none; }
+  .support-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); }
+}
+@media (max-width: 40rem) {
+  .top .wrap { flex-wrap: wrap; gap: .25rem 1.25rem; padding-block: .5rem; }
+  .top nav { order: 3; width: 100%; }
+  html { scroll-padding-top: 6.5rem; }
+  .states { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  th { width: 40%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

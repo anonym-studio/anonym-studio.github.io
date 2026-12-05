@@ -10,6 +10,8 @@
   --motone-accent: #ff9f0a;
   --sdedit: #dcefe9;
   --sdedit-accent: #126f60;
+  --c23: #000;
+  --c23-accent: #38ff70;
   --castmatrix: #10223a;
   --castmatrix-accent: #22d3ee;
   --sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", Meiryo, sans-serif;
@@ -57,11 +59,13 @@ html:not(.js) .lang { display: none; }
 .works span { font-size: .875rem; line-height: 1.6; }
 .work-motone a { background: var(--motone); color: var(--motone-accent); }
 .work-sdedit a { background: var(--sdedit-accent); color: var(--paper); }
+.work-c23 a { background: var(--c23); color: var(--c23-accent); }
 .work-castmatrix a { background: var(--castmatrix); color: var(--castmatrix-accent); }
 .works a:focus-visible { outline-color: var(--ink); }
 /* 選んでいる作品の色が、ワードマークの O に入る。 */
 .hero:has(.work-motone:hover, .work-motone:focus-within) .hole { fill: var(--motone-accent); }
 .hero:has(.work-sdedit:hover, .work-sdedit:focus-within) .hole { fill: var(--sdedit-accent); }
+.hero:has(.work-c23:hover, .work-c23:focus-within) .hole { fill: var(--c23-accent); }
 .hero:has(.work-castmatrix:hover, .work-castmatrix:focus-within) .hole { fill: var(--castmatrix-accent); }
 
 /* プロダクト: それぞれの公式サイトの配色で帯にする */
@@ -90,6 +94,10 @@ html:not(.js) .lang { display: none; }
 .product.sdedit { background: var(--sdedit); color: #152b37; --soft: #40606a; --rule: rgba(21, 43, 55, .2); --accent: var(--sdedit-accent); --on-accent: #fff; }
 .window img { width: 100%; border-radius: .75rem; box-shadow: 0 1.5rem 3rem -1.5rem rgba(13, 55, 47, .55); }
 
+.product.c23 { background: var(--c23); color: #d9ffe4; --soft: #8fbc9d; --rule: rgba(56, 255, 112, .3); --accent: var(--c23-accent); --on-accent: #000; }
+.c23 .name { color: var(--c23-accent); font-family: Menlo, ui-monospace, SFMono-Regular, Consolas, monospace; }
+.c23 .name img { border-radius: 19%; border: 1px solid var(--rule); }
+
 .product.castmatrix { background: var(--castmatrix); color: #eef4fb; --soft: #a9bbd1; --rule: rgba(238, 244, 251, .18); --accent: var(--castmatrix-accent); --on-accent: #06202a; }
 .art img { width: 100%; }
 
@@ -116,15 +124,20 @@ footer span:first-child { margin-right: auto; }
 @media (min-width: 56rem) {
   .product .wrap { grid-template-columns: 5fr 6fr; }
   .sdedit .wrap { grid-template-columns: 5fr 7fr; }
-  .castmatrix .wrap { grid-template-columns: 1fr 1fr; }
+  .c23 .wrap, .castmatrix .wrap { grid-template-columns: 1fr 1fr; }
   .repos li { grid-template-columns: 14rem 1fr 12rem; }
   .repos .links { justify-content: flex-end; }
+}
+@media (max-width: 64rem) {
+  .works { flex-wrap: wrap; }
+  .works li { flex-basis: 40%; }
 }
 @media (max-width: 40rem) {
   .top .wrap { flex-wrap: wrap; gap: .25rem 1.25rem; padding-block: .5rem; }
   .top nav { order: 3; width: 100%; font-size: .8125rem; }
   html { scroll-padding-top: 6rem; }
   .works { flex-direction: column; }
+  .works li { flex-basis: auto; }
   .works a { min-height: 6.5rem; }
 }
 @media (prefers-reduced-motion: reduce) {

@@ -99,6 +99,13 @@ h2 { font-size: clamp(1.6rem, 3.4vw, 2.4rem); line-height: 1.4; font-weight: 800
 .moves p { margin: 0; color: var(--dim); max-width: 32em; }
 .moves svg { width: 9rem; height: 3rem; fill: none; stroke: var(--c); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
 
+.video-grid { display: grid; justify-content: center; grid-template-columns: minmax(0, 40rem) clamp(11rem, 28vw, 15rem); gap: 2rem clamp(1.25rem, 5vw, 5rem); align-items: center; }
+.video-grid video { display: block; width: 100%; height: auto; aspect-ratio: 540 / 1174; margin-inline: auto; border-radius: 1.6rem; border: 1px solid var(--line); background: #000; }
+.video-grid .facts { grid-template-columns: max-content 1fr; font-variant-numeric: tabular-nums; }
+.video-grid .facts dt { padding-right: 1.5rem; }
+.video-grid .facts dd { border-top: 1px solid var(--line); padding-top: .85rem; }
+#video { padding-top: 0; }
+
 .screens { background: linear-gradient(var(--night), var(--deep) 30%, var(--deep) 70%, var(--night)); }
 .rail { display: grid; grid-auto-flow: column; grid-auto-columns: min(17rem, 72vw); gap: 1.5rem; overflow-x: auto; scroll-snap-type: x mandatory; padding: .25rem max(1.25rem, (100% - 72rem) / 2) 1.25rem; scroll-padding-inline: max(1.25rem, (100% - 72rem) / 2); }
 .rail figure { margin: 0; scroll-snap-align: start; }
@@ -169,9 +176,13 @@ footer .wrap > :first-child { margin-right: auto; }
   .toc ul { display: flex; flex-wrap: wrap; gap: .5rem; }
   .toc a { border: 1px solid var(--line); border-radius: 99px; padding: .25rem .8rem; }
 }
+@media (max-width: 36rem) {
+  .video-grid { grid-template-columns: minmax(0, 1fr); }
+  .video-grid video { width: min(100%, 13rem); }
+}
 @media (max-width: 40rem) {
   .top .wrap { flex-wrap: wrap; gap: .25rem 1rem; padding-block: .5rem; }
-  .top nav { order: 3; width: 100%; justify-content: space-between; }
+  .top nav { order: 3; width: 100%; justify-content: space-between; gap: .5rem; font-size: .8125rem; white-space: nowrap; }
   html { scroll-padding-top: 7rem; }
   .moves li { grid-template-columns: 1fr 6rem; gap: .5rem 1rem; }
   .moves p { grid-column: 1 / -1; grid-row: 2; }

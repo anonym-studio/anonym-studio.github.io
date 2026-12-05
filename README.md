@@ -11,6 +11,7 @@ ANONYM STUDIO の名義でリリースしているアプリとウェブサイト
 ├── index.html        トップページ（LP）
 ├── assets/           トップページ用の CSS、JavaScript、画像
 ├── motone/           MOTONE の公式サイト、マニュアル、プライバシーポリシー
+├── c23/              C23 の公式サイト、マニュアル、プライバシーポリシー
 ├── docs/             仕様書と運用手順
 ├── robots.txt
 ├── sitemap.xml
