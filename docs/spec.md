@@ -89,6 +89,7 @@ OS 標準のゴシック体を使う。ワードマーク「ANONYM」はイン�
 - sdedit の公式サイトは言語ごとに URL が違うので、リンクを2つ書いて出し分ける。
 - JavaScript が無効な場合は、両方の言語を表示する。
 - 検索エンジンと SNS 向けの情報（description、OG）は日本語を主にする。
+- プライバシーポリシーのページは `<meta name="robots" content="noindex">` で検索結果に出さない。`sitemap.xml` にも載せない。クローラーが指定を読めるように、`robots.txt` では拒否しない。
 
 ## 6. 技術方針
 
