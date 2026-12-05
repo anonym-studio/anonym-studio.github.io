@@ -1,39 +1,246 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="ja" data-title-ja="MOTONE（モートン） — 振って弾く、手のひらの楽器" data-title-en="MOTONE — Play it by moving your iPhone">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MOTONE サポート / Support</title>
-<style>
-body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans",sans-serif;max-width:40rem;margin:0 auto;padding:2rem 1.25rem;line-height:1.7;background:#0c0d1f;color:#eceef5}
-a{color:#ffb366}h1{font-size:1.5rem}h2{font-size:1.15rem;margin-top:2.5rem}hr{border:0;border-top:1px solid #333755;margin:3rem 0}
-</style>
+<title>MOTONE（モートン） — 振って弾く、手のひらの楽器</title>
+<meta name="description" content="MOTONE は iPhone を手に持って動かして弾く楽器です。オンラインマニュアルとサポート。 An instrument you play by moving your iPhone.">
+<meta name="theme-color" content="#0c0d1f">
+<meta property="og:title" content="MOTONE（モートン）">
+<meta property="og:description" content="振って弾く、手のひらの楽器 / Play it by moving your iPhone">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://anonym-studio.github.io/motone/">
+<meta property="og:image" content="https://anonym-studio.github.io/motone/assets/img/en-play.jpg">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/touch-icon.png">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js"></script>
+<script src="assets/demo.js" defer></script>
 </head>
 <body>
-<h1>MOTONE（モートン） サポート</h1>
-<p>iPhoneを手に持って、動かして弾く楽器です。</p>
-<h2>お問い合わせ</h2>
-<p><a href="mailto:anonym.studio.info@gmail.com">anonym.studio.info@gmail.com</a><br>機種、iOSの版、「編集 &gt; 曲」に表示されるアプリの版を添えてください。</p>
-<h2>よくある質問</h2>
-<p><strong>音が出ない</strong><br>本体の音量を確認してください。</p>
-<p><strong>音が遅れる</strong><br>Bluetoothのイヤホンやスピーカーでは遅れます。本体のスピーカーか有線を使ってください。</p>
-<p><strong>傾きの中心がずれる</strong><br>弾く姿勢で「ここを中心」を押してください。</p>
-<p><strong>安全に使うには</strong><br>まわりに十分な空間を取り、落とさないようにストラップを使ってください。</p>
-<p><a href="privacy.html">プライバシーポリシー</a></p>
-<hr>
-<div lang="en" id="en">
-<h1>MOTONE Support</h1>
-<p>An instrument you play by holding your iPhone and moving it.</p>
-<h2>Contact</h2>
-<p><a href="mailto:anonym.studio.info@gmail.com">anonym.studio.info@gmail.com</a><br>Please include your iPhone model, iOS version, and the app version shown in Edit &gt; Song.</p>
-<h2>FAQ</h2>
-<p><strong>No sound</strong><br>Check the device volume.</p>
-<p><strong>The sound is delayed</strong><br>Bluetooth headphones and speakers add delay. Use the built-in speaker or wired headphones.</p>
-<p><strong>The tilt feels off-center</strong><br>Hold the phone in your playing position and tap “Center”.</p>
-<p><strong>Safety</strong><br>Make room around you and use a wrist strap so you don’t drop your phone.</p>
-<p><a href="privacy.html">Privacy Policy</a></p>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./" data-keep aria-label="MOTONE"><img src="assets/logo.svg" alt="MOTONE" width="156" height="32"></a>
+    <nav>
+      <a href="#play"><span class="ja">弾き方</span><span class="en" lang="en">How it plays</span></a>
+      <a href="#screens"><span class="ja">画面</span><span class="en" lang="en">Screens</span></a>
+      <a href="manual.html" data-keep><span class="ja">マニュアル</span><span class="en" lang="en">Manual</span></a>
+      <a href="#support"><span class="ja">サポート</span><span class="en" lang="en">Support</span></a>
+    </nav>
+    <button class="lang" type="button"><span class="ja" lang="en">English</span><span class="en" lang="ja">日本語</span></button>
+  </div>
+</header>
+
+<main id="en">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <div class="lockup">
+      <img class="appicon" src="assets/icon.svg" alt="" width="72" height="72">
+      <svg class="wordmark" viewBox="-14 -72 1398 286" role="img" aria-label="MOTONE">
+        <path d="M0 200V0L95 125L190 0V200"/>
+        <path transform="translate(256)" d="M100 0A100 100 0 1 1 99.9 0Z"/>
+        <path transform="translate(522)" d="M0 0H160M80 0V200"/>
+        <path transform="translate(748)" d="M100 0A100 100 0 1 1 99.9 0Z"/>
+        <path transform="translate(1014)" d="M0 200V0L165 200V0"/>
+        <path transform="translate(1245)" d="M125 0H0V200H125M0 100H108"/>
+        <path class="bar" d="M278 -58H434"/>
+      </svg>
+      </div>
+      <div class="naming ja">
+        <p><strong>モーション＋トーンで「モートン」。</strong></p>
+        <p>「そうは読まんやろ。モートーンじゃない？」と思われそうですが、「モートン」と呼んでほしくて、最初の O にだけ「<b>¯</b>」をつけました。それがアプリのアイコンになっています。</p>
+      </div>
+      <h1><span class="ja">振って弾く、手のひらの楽器</span><span class="en" lang="en">Play it by moving your iPhone</span></h1>
+      <p class="lead ja">画面を押さえるとリズムが鳴り、端末を傾けると音の高さが変わる。大きく振り続ければ熱がたまり、音が開いていきます。</p>
+      <p class="lead en" lang="en">Hold the screen and the rhythm runs. Tilt the phone to change pitch. Keep shaking and the heat builds until the sound breaks open.</p>
+      <p class="actions">
+        <a class="button primary" href="manual.html" data-keep><span class="ja">オンラインマニュアル</span><span class="en" lang="en">Online manual</span></a>
+        <a class="button" href="#support"><span class="ja">サポート</span><span class="en" lang="en">Support</span></a>
+      </p>
+      <!-- 公開されたら、ここを App Store へのリンクに差し替える。 -->
+      <p class="status"><span class="ja">iPhone 用。App Store で公開準備中です。</span><span class="en" lang="en">For iPhone. Coming soon to the App Store.</span></p>
+    </div>
+
+    <div class="toy">
+      <div class="readout">
+        <span class="note">B♭2</span>
+        <div>
+          <div class="meter tilt"><span class="ja">傾き</span><span class="en" lang="en">Tilt</span><span class="track"><i></i></span></div>
+          <div class="meter power"><span class="ja">パワー</span><span class="en" lang="en">Power</span><span class="track"><i></i></span></div>
+        </div>
+      </div>
+      <div class="heat" aria-hidden="true"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i><i style="--n:8"></i><i style="--n:9"></i></div>
+      <div class="pads">
+        <button class="pad" type="button" data-pattern="pulse" data-per="4"><span class="tag">Pulse<span class="steps"><i class="s"></i><i class="s"></i><i class="s"></i><i class="s"></i><i class="s"></i><i class="s"></i><i class="s"></i><i class="s"></i></span></span><span class="finger"></span></button>
+        <button class="pad" type="button" data-pattern="offbeat" data-per="2"><span class="tag">Offbeat<span class="steps"><i></i><i class="s"></i><i></i><i class="s"></i><i></i><i class="s"></i><i></i><i class="s"></i></span></span><span class="finger"></span></button>
+        <button class="pad" type="button" data-pattern="tresillo" data-per="4"><span class="tag">3-3-2<span class="steps"><i class="a"></i><i></i><i></i><i class="a"></i><i></i><i></i><i class="s"></i><i></i></span></span><span class="finger"></span></button>
+        <button class="pad" type="button" data-pattern="acid" data-per="4"><span class="tag">Acid<span class="steps"><i class="a"></i><i class="s"></i><i class="s"></i><i class="a"></i><i></i><i class="s"></i><i class="s"></i><i class="a"></i><i class="s"></i><i></i><i class="s"></i><i class="a"></i><i class="s"></i><i class="s"></i><i class="a"></i><i class="s"></i></span></span><span class="finger"></span></button>
+      </div>
+      <p class="how ja">ここで試せます（音が出ます）。パッドを押さえたまま、上下で音の高さ、左右で明るさ。素早く動かすと熱がたまります。キーボードは Space と ↑↓。これはブラウザ用の簡易版で、音色は「<b class="sound-name">Acid</b>」です。</p>
+      <p class="how en" lang="en">Try it here (sound on). Hold a pad, move up and down for pitch, left and right for brightness. Move fast to build heat. Keyboard: Space and ↑↓. This is a simplified browser version.</p>
+    </div>
+  </div>
 </div>
-<hr>
-<p><a href="/">ANONYM STUDIO</a></p>
+
+<section class="block" id="play">
+  <div class="wrap">
+    <h2><span class="ja">動きが、そのまま演奏になる</span><span class="en" lang="en">Your movement is the performance</span></h2>
+    <p class="intro ja">鍵盤の位置を覚える必要はありません。音は選んだ音階に収まり、テンポは設定した BPM を保ちます。</p>
+    <p class="intro en" lang="en">No keyboard to memorise. Notes stay within the scale you choose, and the rhythm holds your tempo.</p>
+    <ul class="moves">
+      <li style="--c:var(--ink)">
+        <strong><span class="ja">押さえる</span><span class="en" lang="en">Hold</span></strong>
+        <p><span class="ja">パッドを押さえている間、パターンがテンポに合わせて鳴ります。離せば止まります。</span><span class="en" lang="en">A pattern plays in time for as long as your thumb is on a pad. Let go and it stops.</span></p>
+        <svg viewBox="0 0 144 48" aria-hidden="true"><path d="M6 24h14M38 24h14M70 24h14M102 24h36"/></svg>
+      </li>
+      <li style="--c:var(--tilt)">
+        <strong><span class="ja">傾ける</span><span class="en" lang="en">Tilt</span></strong>
+        <p><span class="ja">端末の先を上げると高く、下げると低く。</span><span class="en" lang="en">Raise the top of the phone to go higher, lower it to go down.</span></p>
+        <svg viewBox="0 0 144 48" aria-hidden="true"><path d="M6 40h26v-11h27v-10h27V9h52"/></svg>
+      </li>
+      <li style="--c:var(--flick)">
+        <strong><span class="ja">フリック</span><span class="en" lang="en">Flick</span></strong>
+        <p><span class="ja">指揮棒のように振り下ろして返すと、強い音になります。</span><span class="en" lang="en">Snap down and back like a conductor’s baton to accent a note.</span></p>
+        <svg viewBox="0 0 144 48" aria-hidden="true"><path d="M8 8C34 8 44 40 70 40S92 16 120 16"/><circle cx="134" cy="15" r="3"/></svg>
+      </li>
+      <li style="--c:var(--orange)">
+        <strong><span class="ja">振り続ける</span><span class="en" lang="en">Shake</span></strong>
+        <p><span class="ja">熱がたまるほど、音は明るく、荒くなります。力を抜くと冷めていきます。</span><span class="en" lang="en">Heat builds and the sound turns brighter and rougher. Ease off and it cools.</span></p>
+        <svg viewBox="0 0 144 48" aria-hidden="true"><path d="M6 24l9-4 10 9 11-15 11 22 12-29 12 34 12-37 12 40 12-40 12 38 10-30 9 12"/></svg>
+      </li>
+      <li style="--c:var(--twist)">
+        <strong><span class="ja">ひねる</span><span class="en" lang="en">Twist</span></strong>
+        <p><span class="ja">手首を回すと表情が変わります。左でこもり、右で鳴き、端で叫びます。</span><span class="en" lang="en">Roll your wrist to change expression: muffled to the left, singing to the right, screaming at the end.</span></p>
+        <svg viewBox="0 0 144 48" aria-hidden="true"><path d="M6 36C40 36 44 12 72 12s32 24 66 24"/><path d="M6 12c34 0 38 24 66 24s32-24 66-24" opacity=".4"/></svg>
+      </li>
+      <li style="--c:var(--turn)">
+        <strong><span class="ja">向ける</span><span class="en" lang="en">Turn</span></strong>
+        <p><span class="ja">左右に向けるとエコーが広がります（Acid ではレゾナンス）。割り当ては変えられます。</span><span class="en" lang="en">Point left or right to add echo (on Acid, turning moves the resonance). You can reassign it.</span></p>
+        <svg viewBox="0 0 144 48" aria-hidden="true"><path d="M72 8v32"/><path d="M52 14c-8 6-8 14 0 20M32 9c-14 10-14 20 0 30M92 14c8 6 8 14 0 20M112 9c14 10 14 20 0 30"/></svg>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block screens" id="screens">
+  <div class="wrap">
+    <h2><span class="ja">弾いたら、自分の楽器に作り替える</span><span class="en" lang="en">Play it, then rebuild it as your own</span></h2>
+    <p class="intro ja">音色、パターン、テンポと音階、パッドの並び。演奏の画面と編集の画面を行き来して育てます。</p>
+    <p class="intro en" lang="en">Sounds, patterns, tempo and scale, pad layouts. Move between playing and editing and make it yours.</p>
+  </div>
+  <div class="rail" tabindex="0">
+    <figure><img data-shot="play" src="assets/img/ja-play.jpg" width="600" height="1304" loading="lazy" alt="演奏画面" data-alt-ja="演奏画面" data-alt-en="Play screen"><figcaption><b><span class="ja">演奏</span><span class="en" lang="en">Play</span></b><span class="ja">音名、傾き、熱がひと目で分かる。</span><span class="en" lang="en">Note, tilt and heat at a glance.</span></figcaption></figure>
+    <figure><img data-shot="sound" src="assets/img/ja-sound.jpg" width="600" height="1304" loading="lazy" alt="音色の画面" data-alt-ja="音色の画面" data-alt-en="Sound screen"><figcaption><b><span class="ja">音色</span><span class="en" lang="en">Sound</span></b><span class="ja">6つの初期音色から作り込む。</span><span class="en" lang="en">Start from six sounds and shape them.</span></figcaption></figure>
+    <figure><img data-shot="pattern" src="assets/img/ja-pattern.jpg" width="600" height="1304" loading="lazy" alt="パターンの画面" data-alt-ja="パターンの画面" data-alt-en="Pattern screen"><figcaption><b><span class="ja">パターン</span><span class="en" lang="en">Pattern</span></b><span class="ja">叩いて、なぞって、おまかせで作る。</span><span class="en" lang="en">Tap them in, draw them, or roll the dice.</span></figcaption></figure>
+    <figure><img data-shot="song" src="assets/img/ja-song.jpg" width="600" height="1304" loading="lazy" alt="曲の画面" data-alt-ja="曲の画面" data-alt-en="Song screen"><figcaption><b><span class="ja">曲</span><span class="en" lang="en">Song</span></b><span class="ja">テンポ、跳ね、キー、音階。</span><span class="en" lang="en">Tempo, swing, key and scale.</span></figcaption></figure>
+    <figure><img data-shot="guide" src="assets/img/ja-guide.jpg" width="600" height="1304" loading="lazy" alt="使い方の案内" data-alt-ja="使い方の案内" data-alt-en="In-app guide"><figcaption><b><span class="ja">案内</span><span class="en" lang="en">Guide</span></b><span class="ja">持ち方と弾き方は、最初に表示。</span><span class="en" lang="en">How to hold and play, shown on first launch.</span></figcaption></figure>
+  </div>
+</section>
+
+<section class="block" id="sounds">
+  <div class="wrap">
+    <h2><span class="ja">アナログモデリングの音源を内蔵</span><span class="en" lang="en">A virtual analog synth inside</span></h2>
+    <p class="intro ja">アプリには6つの初期音色があります。下を押すと、ブラウザの簡易版の音で雰囲気を試せます。選んだ音は上のパッドにも使われます。</p>
+    <p class="intro en" lang="en">The app ships with six sounds. Tap one to hear a rough browser approximation; the pads above will use it too.</p>
+    <div class="sounds">
+      <button class="sound" type="button" data-sound="pluck" aria-pressed="false" style="--c:#ff9f0a"><b>Pluck</b><span class="ja">歯切れのよい弦</span><span class="en" lang="en">Crisp pluck</span></button>
+      <button class="sound" type="button" data-sound="fatbass" aria-pressed="false" style="--c:#ff453a"><b>Fat Bass</b><span class="ja">太いベース</span><span class="en" lang="en">Thick bass</span></button>
+      <button class="sound" type="button" data-sound="lead" aria-pressed="false" style="--c:#ffd60a"><b>Sharp Lead</b><span class="ja">鋭いリード</span><span class="en" lang="en">Cutting lead</span></button>
+      <button class="sound" type="button" data-sound="pad" aria-pressed="false" style="--c:#64d2ff"><b>Soft Pad</b><span class="ja">ふわっと広がる</span><span class="en" lang="en">Soft and wide</span></button>
+      <button class="sound" type="button" data-sound="acid" aria-pressed="true" style="--c:#30d158"><b>Acid</b><span class="ja">うねるベースライン</span><span class="en" lang="en">Squelchy bass line</span></button>
+      <button class="sound" type="button" data-sound="chip" aria-pressed="false" style="--c:#bf5af2"><b>Chip</b><span class="ja">ゲーム機の音</span><span class="en" lang="en">Game console</span></button>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="features">
+  <div class="wrap make">
+    <div>
+      <h3><span class="ja">パターンを作る</span><span class="en" lang="en">Build patterns</span></h3>
+      <p class="ja">タップとなぞりで打ち込み、音程の形を描く。メトロノームに合わせて叩いて入力することも、アシッドのフレーズをおまかせで作ることもできます。</p>
+      <p class="en" lang="en">Tap and drag steps, draw the pitch contour, play a rhythm in against the metronome, or generate a random acid phrase.</p>
+    </div>
+    <div>
+      <h3><span class="ja">パッドを組み替える</span><span class="en" lang="en">Rearrange the pads</span></h3>
+      <p class="ja">最大5列×6行。結合して大きなパッドにしたり、指の左右の動きに音の変化を割り当てたりできます。</p>
+      <p class="en" lang="en">Up to 5 columns by 6 rows. Merge cells into big pads and give each one a change that follows your finger sideways.</p>
+    </div>
+    <div>
+      <h3><span class="ja">エフェクトを指で掛ける</span><span class="en" lang="en">Punch in effects</span></h3>
+      <p class="ja">スタッター、エコー投げ、残響、ローファイのパッド。触れている間だけ掛かります。</p>
+      <p class="en" lang="en">Stutter, echo throw, reverb and lo-fi pads that work only while you touch them.</p>
+    </div>
+    <div>
+      <h3><span class="ja">音を保存する</span><span class="en" lang="en">Keep your sounds</span></h3>
+      <p class="ja">つまみで調整した音を、自分の音色として保存。作ったものは端末の中に残ります。</p>
+      <p class="en" lang="en">Tweak a sound and save it as your own. Everything you make stays on your device.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="about">
+  <div class="wrap">
+    <h2><span class="ja">アプリについて</span><span class="en" lang="en">About the app</span></h2>
+    <dl class="facts">
+      <dt><span class="ja">対応</span><span class="en" lang="en">Requires</span></dt><dd><span class="ja">iPhone（iOS 18 以降）</span><span class="en" lang="en">iPhone with iOS 18 or later</span></dd>
+      <dt><span class="ja">価格</span><span class="en" lang="en">Price</span></dt><dd><span class="ja">無料</span><span class="en" lang="en">Free</span></dd>
+      <dt><span class="ja">表示言語</span><span class="en" lang="en">Languages</span></dt><dd><span class="ja">日本語、英語</span><span class="en" lang="en">Japanese, English</span></dd>
+      <dt><span class="ja">データ</span><span class="en" lang="en">Data</span></dt><dd><span class="ja">収集しません。広告もアカウント登録もありません</span><span class="en" lang="en">None collected. No ads, no account</span></dd>
+      <dt><span class="ja">開発</span><span class="en" lang="en">Developer</span></dt><dd>ANONYM STUDIO</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="block support" id="support">
+  <div class="wrap support-grid">
+    <div>
+      <h2><span class="ja">サポート</span><span class="en" lang="en">Support</span></h2>
+      <p><a class="button primary" href="manual.html" data-keep><span class="ja">オンラインマニュアル</span><span class="en" lang="en">Online manual</span></a></p>
+      <h3><span class="ja">お問い合わせ</span><span class="en" lang="en">Contact</span></h3>
+      <p class="mail"><a href="mailto:anonym.studio.info@gmail.com">anonym.studio.info@gmail.com</a></p>
+      <p class="ja">機種、iOS の版、「編集 &gt; 曲」に表示されるアプリの版を添えてください。</p>
+      <p class="en" lang="en">Please include your iPhone model, iOS version, and the app version shown in Edit &gt; Song.</p>
+      <p><a href="privacy.html" data-keep><span class="ja">プライバシーポリシー</span><span class="en" lang="en">Privacy Policy</span></a></p>
+    </div>
+    <div>
+      <h3><span class="ja">よくある質問</span><span class="en" lang="en">Questions</span></h3>
+      <details>
+        <summary><span class="ja">音が出ない</span><span class="en" lang="en">There is no sound</span></summary>
+        <p><span class="ja">本体の音量を確認し、パッドを押さえてください。音はパッドを押さえている間に鳴ります。</span><span class="en" lang="en">Check the device volume, then hold a pad. The instrument sounds while a pad is held.</span></p>
+      </details>
+      <details>
+        <summary><span class="ja">音が遅れる</span><span class="en" lang="en">The sound is delayed</span></summary>
+        <p><span class="ja">Bluetooth のイヤホンやスピーカーでは遅れます。本体のスピーカーか有線を使ってください。</span><span class="en" lang="en">Bluetooth headphones and speakers add delay. Use the built-in speaker or wired headphones.</span></p>
+      </details>
+      <details>
+        <summary><span class="ja">傾きの中心がずれる</span><span class="en" lang="en">The tilt feels off-center</span></summary>
+        <p><span class="ja">弾く姿勢で「ここを中心」を押してください。</span><span class="en" lang="en">Hold the phone in your playing position and tap “Center”.</span></p>
+      </details>
+      <details>
+        <summary><span class="ja">ボタンが押せないことがある</span><span class="en" lang="en">Some buttons don’t respond</span></summary>
+        <p><span class="ja">パッドを押さえている間は、演奏中に設定が変わらないように操作を止めています。指を離してから操作してください。</span><span class="en" lang="en">Settings are locked while a pad is held so they can’t change mid-performance. Lift your thumb first.</span></p>
+      </details>
+      <details>
+        <summary><span class="ja">作った音色やパターンはどこに保存される</span><span class="en" lang="en">Where are my sounds and patterns saved?</span></summary>
+        <p><span class="ja">端末の中に保存します。アプリを削除すると消えます。</span><span class="en" lang="en">On your device. Deleting the app removes them.</span></p>
+      </details>
+      <details>
+        <summary><span class="ja">安全に使うには</span><span class="en" lang="en">How do I play safely?</span></summary>
+        <p><span class="ja">まわりに十分な空間を取り、落とさないようにストラップを使ってください。</span><span class="en" lang="en">Make room around you and use a wrist strap so you don’t drop your phone.</span></p>
+      </details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 ANONYM STUDIO</span>
+    <a href="manual.html" data-keep><span class="ja">マニュアル</span><span class="en" lang="en">Manual</span></a>
+    <a href="privacy.html" data-keep><span class="ja">プライバシーポリシー</span><span class="en" lang="en">Privacy Policy</span></a>
+    <a href="/">ANONYM STUDIO</a>
+  </div>
+</footer>
 </body>
 </html>
