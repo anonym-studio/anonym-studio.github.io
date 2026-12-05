@@ -1,20 +1,206 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="ja" data-title-ja="ANONYM STUDIO — アプリとウェブをつくるスタジオ" data-title-en="ANONYM STUDIO — Apps and web software">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ANONYM STUDIO</title>
-<style>
-body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans",sans-serif;max-width:40rem;margin:0 auto;padding:2rem 1.25rem;line-height:1.7;background:#0c0d1f;color:#eceef5}
-a{color:#ffb366}h1{font-size:1.5rem}h2{font-size:1.15rem;margin-top:2.5rem}hr{border:0;border-top:1px solid #333755;margin:3rem 0}
-</style>
+<title>ANONYM STUDIO — アプリとウェブをつくるスタジオ</title>
+<meta name="description" content="ANONYM STUDIO の公式サイト。MOTONE、sdedit、CastMatrix と、公開しているオープンソースを紹介します。 Apps, web software and open source by ANONYM STUDIO.">
+<meta name="theme-color" content="#e9ebee">
+<link rel="canonical" href="https://anonym-studio.github.io/">
+<meta property="og:title" content="ANONYM STUDIO">
+<meta property="og:description" content="MOTONE、sdedit、CastMatrix と、公開しているオープンソース。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://anonym-studio.github.io/">
+<meta property="og:image" content="https://anonym-studio.github.io/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js"></script>
 </head>
 <body>
-<h1>ANONYM STUDIO</h1>
-<h2>MOTONE（モートン）</h2>
-<p>iPhoneを手に持って、動かして弾く楽器です。開発中。<br><span lang="en">An instrument you play by moving your iPhone. In development.</span></p>
-<p><a href="motone/">サポート / Support</a><br><a href="motone/privacy.html">プライバシーポリシー / Privacy Policy</a></p>
-<h2>お問い合わせ / Contact</h2>
-<p><a href="mailto:anonym.studio.info@gmail.com">anonym.studio.info@gmail.com</a></p>
+<a class="skip" href="#main"><span class="ja">本文へ移動</span><span class="en" lang="en">Skip to content</span></a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./">ANONYM STUDIO</a>
+    <nav>
+      <a href="#products"><span class="ja">プロダクト</span><span class="en" lang="en">Products</span></a>
+      <a href="#oss"><span class="ja">オープンソース</span><span class="en" lang="en">Open source</span></a>
+      <a href="#contact"><span class="ja">お問い合わせ</span><span class="en" lang="en">Contact</span></a>
+    </nav>
+    <button class="lang" type="button"><span class="ja" lang="en">English</span><span class="en" lang="ja">日本語</span></button>
+  </div>
+</header>
+
+<main id="main">
+<div class="hero">
+  <div class="wrap">
+    <h1>
+      <svg class="wordmark" viewBox="0 0 1200 200" role="img" aria-label="ANONYM STUDIO">
+        <path d="M0 200L68 0H122L190 200H139L128 164H62L51 200ZM75 122H115L95 56Z" fill-rule="evenodd"/>
+        <path d="M208 200V0H260L332 118V0H378V200H326L254 82V200Z"/>
+        <circle class="hole" cx="492" cy="100" r="55"/>
+        <path d="M492 0a100 100 0 1 1-.1 0ZM492 46a54 54 0 1 0 .1 0Z" fill-rule="evenodd"/>
+        <path d="M606 200V0H658L730 118V0H776V200H724L652 82V200Z"/>
+        <path d="M786 0H842L876 66L910 0H966L899 118V200H853V118Z"/>
+        <path d="M980 200V0H1038L1090 105L1142 0H1200V200H1154V74L1108 166H1072L1026 74V200Z"/>
+      </svg>
+      <span class="studio" aria-hidden="true"><i>S</i><i>T</i><i>U</i><i>D</i><i>I</i><i>O</i></span>
+    </h1>
+    <p class="statement ja">アプリ、ウェブ、オープンソース。</p>
+    <p class="statement en" lang="en">Apps, web and open source.</p>
+  </div>
+
+  <ul class="works wrap">
+    <li class="work-motone">
+      <a href="#motone">
+        <b>MOTONE</b>
+        <span class="ja">動かして弾く iPhone の楽器</span><span class="en" lang="en">An iPhone instrument you play by moving</span>
+      </a>
+    </li>
+    <li class="work-sdedit">
+      <a href="#sdedit">
+        <b>sdedit</b>
+        <span class="ja">CLI エージェント向けのデスクトップワークスペース</span><span class="en" lang="en">A desktop workspace for CLI agents</span>
+      </a>
+    </li>
+    <li class="work-castmatrix">
+      <a href="#castmatrix">
+        <b>CastMatrix</b>
+        <span class="ja">店舗サイトと運用管理のテンプレート</span><span class="en" lang="en">A website and back-office template for venues</span>
+      </a>
+    </li>
+  </ul>
+</div>
+
+<div id="products">
+
+<section class="product motone" id="motone" aria-labelledby="motone-name">
+  <div class="wrap">
+    <div class="copy">
+      <p class="name"><img src="motone/assets/icon.svg" alt="" width="56" height="56"><span id="motone-name">MOTONE</span></p>
+      <h2><span class="ja">振って弾く、手のひらの楽器</span><span class="en" lang="en">Play it by moving your iPhone</span></h2>
+      <p class="ja">画面を押さえるとリズムが鳴り、端末を傾けると音の高さが変わります。振り続けるほど、音が開いていきます。</p>
+      <p class="en" lang="en">Hold the screen and the rhythm runs. Tilt to change pitch. Keep shaking and the sound opens up.</p>
+      <dl>
+        <div><dt><span class="ja">対応</span><span class="en" lang="en">Platform</span></dt><dd><span class="ja">iPhone（iOS 18 以降）</span><span class="en" lang="en">iPhone, iOS 18 or later</span></dd></div>
+        <div><dt><span class="ja">価格</span><span class="en" lang="en">Price</span></dt><dd><span class="ja">無料</span><span class="en" lang="en">Free</span></dd></div>
+        <div><dt><span class="ja">状況</span><span class="en" lang="en">Status</span></dt><dd><span class="ja">App Store で公開準備中</span><span class="en" lang="en">Coming soon to the App Store</span></dd></div>
+      </dl>
+      <p class="actions">
+        <a class="button primary" href="motone/" data-keep><span class="ja">MOTONE 公式サイト</span><span class="en" lang="en">MOTONE website</span></a>
+        <a href="motone/manual.html" data-keep><span class="ja">マニュアル</span><span class="en" lang="en">Manual</span></a>
+        <a href="motone/privacy.html" data-keep><span class="ja">プライバシーポリシー</span><span class="en" lang="en">Privacy Policy</span></a>
+      </p>
+    </div>
+    <div class="phones">
+      <img data-src-ja="motone/assets/img/ja-play.jpg" data-src-en="motone/assets/img/en-play.jpg" src="motone/assets/img/ja-play.jpg" width="600" height="1304" loading="lazy" alt="MOTONE の演奏画面" data-alt-ja="MOTONE の演奏画面" data-alt-en="MOTONE play screen">
+      <img data-src-ja="motone/assets/img/ja-pattern.jpg" data-src-en="motone/assets/img/en-pattern.jpg" src="motone/assets/img/ja-pattern.jpg" width="600" height="1304" loading="lazy" alt="MOTONE のパターン編集画面" data-alt-ja="MOTONE のパターン編集画面" data-alt-en="MOTONE pattern editor">
+    </div>
+  </div>
+</section>
+
+<section class="product sdedit" id="sdedit" aria-labelledby="sdedit-name">
+  <div class="wrap">
+    <div class="copy">
+      <p class="name"><img src="assets/img/sdedit-icon.png" alt="" width="56" height="56"><span id="sdedit-name">sdedit</span></p>
+      <h2><span class="ja">CLI エージェントを並べて、コードを見る</span><span class="en" lang="en">Run CLI agents side by side with your code</span></h2>
+      <p class="ja">複数のターミナルで AI エージェントを動かしながら、コードの閲覧、編集、プレビューができるデスクトップアプリです。</p>
+      <p class="en" lang="en">A desktop app for viewing, editing and previewing code while AI agents run in multiple terminals.</p>
+      <dl>
+        <div><dt><span class="ja">対応</span><span class="en" lang="en">Platform</span></dt><dd><span class="ja">macOS、Windows、Linux</span><span class="en" lang="en">macOS, Windows, Linux</span></dd></div>
+        <div><dt><span class="ja">ライセンス</span><span class="en" lang="en">License</span></dt><dd><span class="ja">MIT（オープンソース）</span><span class="en" lang="en">MIT, open source</span></dd></div>
+        <div><dt><span class="ja">状況</span><span class="en" lang="en">Status</span></dt><dd><span class="ja">プレリリース。名称は仮です</span><span class="en" lang="en">Prerelease. The name is provisional</span></dd></div>
+      </dl>
+      <p class="actions">
+        <a class="button primary ja" href="https://anonym-studio.github.io/sdedit/ja/">sdedit 公式サイト</a>
+        <a class="button primary en" lang="en" href="https://anonym-studio.github.io/sdedit/en/">sdedit website</a>
+        <a class="button" href="https://github.com/anonym-studio/sdedit"><span class="ja">GitHub リポジトリ</span><span class="en" lang="en">GitHub repository</span></a>
+        <a href="https://github.com/anonym-studio/sdedit/releases/latest"><span class="ja">ダウンロード</span><span class="en" lang="en">Download</span></a>
+      </p>
+    </div>
+    <figure class="window">
+      <img data-src-ja="assets/img/sdedit-ja.png" data-src-en="assets/img/sdedit-en.png" src="assets/img/sdedit-ja.png" width="1152" height="760" loading="lazy" alt="sdedit の画面。エクスプローラー、コード、2つのターミナルが並んでいる" data-alt-ja="sdedit の画面。エクスプローラー、コード、2つのターミナルが並んでいる" data-alt-en="sdedit with the Explorer, a code file and two terminals in split panes">
+    </figure>
+  </div>
+</section>
+
+<section class="product castmatrix" id="castmatrix" aria-labelledby="castmatrix-name">
+  <div class="wrap">
+    <div class="copy">
+      <p class="name"><span id="castmatrix-name">CastMatrix</span></p>
+      <h2><span class="ja">公開サイトと店舗運用を、ひとつのパッケージに</span><span class="en" lang="en">Public website and back office in one package</span></h2>
+      <p class="ja">男性向け風俗店の公式サイトと、キャスト管理・出勤表・CMS を一体で提供する Cloudflare 向けのテンプレートです。</p>
+      <p class="en" lang="en">A Cloudflare template for adult-entertainment venues in Japan: public website, staff profiles, shift schedules and CMS.</p>
+      <dl>
+        <div><dt><span class="ja">対象</span><span class="en" lang="en">For</span></dt><dd><span class="ja">店舗の Web 担当者、制作会社</span><span class="en" lang="en">Venue web staff and agencies</span></dd></div>
+        <div><dt><span class="ja">提供形態</span><span class="en" lang="en">Delivery</span></dt><dd><span class="ja">買い切り、ソースコード納品</span><span class="en" lang="en">One-time purchase with source code</span></dd></div>
+        <div><dt><span class="ja">言語</span><span class="en" lang="en">Language</span></dt><dd><span class="ja">日本語</span><span class="en" lang="en">Japanese only</span></dd></div>
+      </dl>
+      <p class="actions">
+        <a class="button primary" href="https://castmatrix.biz/"><span class="ja">CastMatrix 公式サイト</span><span class="en" lang="en">CastMatrix website (Japanese)</span></a>
+      </p>
+    </div>
+    <figure class="art">
+      <img src="assets/img/castmatrix.jpg" width="1200" height="630" loading="lazy" alt="CastMatrix のキービジュアル" data-alt-ja="CastMatrix のキービジュアル" data-alt-en="CastMatrix key visual">
+    </figure>
+  </div>
+</section>
+
+</div>
+
+<section class="oss" id="oss" aria-labelledby="oss-title">
+  <div class="wrap">
+    <div class="oss-head">
+      <h2 id="oss-title"><span class="ja">オープンソース</span><span class="en" lang="en">Open source</span></h2>
+      <p class="ja">GitHub で公開している、そのほかのツールです。いずれも MIT ライセンスです。</p>
+      <p class="en" lang="en">Other tools we publish on GitHub, all under the MIT License.</p>
+    </div>
+    <!-- 追加のしかたは docs/operations.md を参照。 -->
+    <ul class="repos">
+      <li>
+        <h3>Nano-API-Proxy</h3>
+        <div>
+          <p class="ja">Chrome に内蔵された Gemini Nano で、OpenAI などの LLM API を手元で再現する Chrome 拡張機能。API キーなしで開発や結合テストができます。</p>
+          <p class="en" lang="en">A Chrome extension that emulates OpenAI and other LLM APIs locally with Chrome’s built-in Gemini Nano. Develop and test without API keys.</p>
+          <p class="tech">JavaScript, Chrome extension</p>
+        </div>
+        <p class="links">
+          <a href="https://github.com/anonym-studio/Nano-API-Proxy" aria-label="Nano-API-Proxy — GitHub">GitHub</a>
+        </p>
+      </li>
+      <li>
+        <h3>Repo-Naut</h3>
+        <div>
+          <p class="ja">ローカルに散らばった Git リポジトリを、一覧、起動、タスク管理、アーカイブまでまとめて扱うデスクトップアプリ。</p>
+          <p class="en" lang="en">A desktop app for managing your local Git repositories: overview, quick launch, task board and archive.</p>
+          <p class="tech">Tauri, React, TypeScript, Rust</p>
+        </div>
+        <p class="links">
+          <a href="https://github.com/anonym-studio/Repo-Naut" aria-label="Repo-Naut — GitHub">GitHub</a>
+          <a href="https://repo-naut.pages.dev/" aria-label="Repo-Naut website"><span class="ja">紹介ページ</span><span class="en" lang="en">Website</span></a>
+        </p>
+      </li>
+    </ul>
+    <p class="more"><a href="https://github.com/anonym-studio?tab=repositories"><span class="ja">GitHub ですべての公開リポジトリを見る</span><span class="en" lang="en">See all public repositories on GitHub</span></a></p>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="contact-title">
+  <div class="wrap">
+    <h2 id="contact-title"><span class="ja">お問い合わせ</span><span class="en" lang="en">Contact</span></h2>
+    <p class="mail"><a href="mailto:anonym.studio.info@gmail.com">anonym.studio.info@gmail.com</a></p>
+    <p class="ja">CastMatrix については、公式サイトに記載の窓口をご利用ください。</p>
+    <p class="en" lang="en">For CastMatrix, please use the contact listed on its website.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 ANONYM STUDIO</span>
+    <a href="https://github.com/anonym-studio">GitHub</a>
+    <a href="motone/privacy.html" data-keep><span class="ja">MOTONE プライバシーポリシー</span><span class="en" lang="en">MOTONE Privacy Policy</span></a>
+  </div>
+</footer>
 </body>
 </html>

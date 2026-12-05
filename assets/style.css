@@ -1,0 +1,134 @@
+/* ANONYM STUDIO のトップページ。
+   スタジオの地は無彩色。色はプロダクトの配色にだけ使う。 */
+:root {
+  --ground: #e9ebee;
+  --paper: #fff;
+  --ink: #000;
+  --dim: #4c5058;
+  --line: #c5c9d0;
+  --motone: #0c0d1f;
+  --motone-accent: #ff9f0a;
+  --sdedit: #dcefe9;
+  --sdedit-accent: #126f60;
+  --castmatrix: #10223a;
+  --castmatrix-accent: #22d3ee;
+  --sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", Meiryo, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--ground); color: var(--ink); font-family: var(--sans); line-height: 1.8; overflow-wrap: break-word; }
+img { max-width: 100%; height: auto; display: block; }
+figure { margin: 0; }
+ul { list-style: none; margin: 0; padding: 0; }
+h1, h2, h3 { line-height: 1.35; margin: 0; text-wrap: balance; word-break: auto-phrase; }
+a { color: inherit; text-underline-offset: .25em; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+.wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+.skip { position: absolute; left: 1rem; top: -4rem; background: var(--paper); padding: .5rem 1rem; z-index: 30; }
+.skip:focus { top: .5rem; }
+
+/* 言語。JavaScript がない場合は両方を表示する。 */
+html.js[lang="ja"] .en, html.js[lang="en"] .ja { display: none !important; }
+html:not(.js) .lang { display: none; }
+
+/* ヘッダー */
+.top { position: sticky; top: 0; z-index: 20; background: var(--ground); border-bottom: 1px solid var(--line); }
+.top .wrap { display: flex; align-items: center; gap: 1.5rem; min-height: 3.5rem; }
+.brand { margin-right: auto; font-weight: 800; font-size: .9375rem; text-decoration: none; white-space: nowrap; }
+.top nav { display: flex; gap: 1.5rem; font-size: .875rem; }
+.top nav a { text-decoration: none; }
+.top nav a:hover { text-decoration: underline; }
+.lang { background: none; border: 1px solid var(--ink); color: var(--ink); font: inherit; font-size: .8125rem; line-height: 1.6; padding: .2rem .75rem; cursor: pointer; }
+.lang:hover { background: var(--ink); color: var(--paper); }
+
+/* ヒーロー: 無彩色のワードマークと、色の付いた作品の目次 */
+.hero { padding: clamp(2.5rem, 7vw, 5.5rem) 0 clamp(2.5rem, 6vw, 4.5rem); }
+.wordmark { display: block; width: 100%; height: auto; fill: var(--ink); }
+.hole { fill: transparent; transition: fill .25s; }
+.studio { display: flex; justify-content: space-between; margin-top: clamp(.5rem, 1.6vw, 1.25rem); font-size: clamp(1.5rem, 5.4vw, 4rem); font-weight: 800; line-height: 1; }
+.studio i { font-style: normal; }
+.statement { max-width: 34em; margin: clamp(1.75rem, 4vw, 3rem) 0 0; font-size: clamp(1.0625rem, 1.8vw, 1.3125rem); }
+
+.works { display: flex; gap: .5rem; margin-top: clamp(2rem, 4vw, 3rem); }
+.works li { flex: 1 1 0; display: flex; transition: flex-grow .35s ease; }
+.works li:hover, .works li:focus-within { flex-grow: 1.45; }
+.works a { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; gap: .25rem; min-height: 11rem; padding: 1.25rem; text-decoration: none; }
+.works b { font-size: clamp(1.375rem, 2.6vw, 2rem); line-height: 1.2; }
+.works span { font-size: .875rem; line-height: 1.6; }
+.work-motone a { background: var(--motone); color: var(--motone-accent); }
+.work-sdedit a { background: var(--sdedit-accent); color: var(--paper); }
+.work-castmatrix a { background: var(--castmatrix); color: var(--castmatrix-accent); }
+.works a:focus-visible { outline-color: var(--ink); }
+/* 選んでいる作品の色が、ワードマークの O に入る。 */
+.hero:has(.work-motone:hover, .work-motone:focus-within) .hole { fill: var(--motone-accent); }
+.hero:has(.work-sdedit:hover, .work-sdedit:focus-within) .hole { fill: var(--sdedit-accent); }
+.hero:has(.work-castmatrix:hover, .work-castmatrix:focus-within) .hole { fill: var(--castmatrix-accent); }
+
+/* プロダクト: それぞれの公式サイトの配色で帯にする */
+.product { padding: clamp(3.5rem, 8vw, 7rem) 0; }
+.product .wrap { display: grid; gap: clamp(2.5rem, 5vw, 4.5rem); align-items: center; }
+.name { display: flex; align-items: center; gap: .875rem; margin: 0 0 1.75rem; font-size: clamp(2rem, 4.5vw, 3.25rem); font-weight: 800; line-height: 1.1; }
+.name img { width: 3.5rem; height: 3.5rem; }
+.product h2 { font-size: clamp(1.25rem, 2.2vw, 1.625rem); margin-bottom: 1rem; }
+.copy > p:not(.name):not(.actions) { max-width: 32em; margin: 0; }
+.product dl { margin: 1.75rem 0 0; font-size: .875rem; }
+.product dl div { display: grid; grid-template-columns: 6.5rem 1fr; gap: 1rem; padding: .5rem 0; border-top: 1px solid var(--rule); }
+.product dt { color: var(--soft); }
+.product dd { margin: 0; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.25rem; margin: 1.75rem 0 0; font-size: .9375rem; }
+.button { display: inline-block; padding: .65rem 1.25rem; border: 2px solid currentColor; font-weight: 700; line-height: 1.5; text-decoration: none; }
+.button:hover { text-decoration: underline; }
+.button.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+
+.product.motone { background: var(--motone); color: #f5f3ff; --soft: #b4b3d4; --rule: rgba(245, 243, 255, .18); --accent: var(--motone-accent); --on-accent: #14100a; }
+.motone .name { color: var(--motone-accent); }
+.motone .name img { border-radius: 23%; }
+.phones { display: flex; justify-content: center; align-items: flex-start; gap: clamp(.75rem, 2vw, 1.5rem); }
+.phones img { width: min(46%, 15rem); border-radius: 1.75rem; border: 1px solid rgba(245, 243, 255, .22); }
+.phones img + img { margin-top: 3.5rem; }
+
+.product.sdedit { background: var(--sdedit); color: #152b37; --soft: #40606a; --rule: rgba(21, 43, 55, .2); --accent: var(--sdedit-accent); --on-accent: #fff; }
+.window img { width: 100%; border-radius: .75rem; box-shadow: 0 1.5rem 3rem -1.5rem rgba(13, 55, 47, .55); }
+
+.product.castmatrix { background: var(--castmatrix); color: #eef4fb; --soft: #a9bbd1; --rule: rgba(238, 244, 251, .18); --accent: var(--castmatrix-accent); --on-accent: #06202a; }
+.art img { width: 100%; }
+
+/* オープンソース: 作品の帯とは別の枠。一覧として静かに並べる */
+.oss { background: var(--paper); padding: clamp(3.5rem, 8vw, 6rem) 0; }
+.oss h2, .contact h2 { font-size: clamp(1.75rem, 3.5vw, 2.5rem); }
+.oss-head p { margin: .75rem 0 0; color: var(--dim); }
+.repos { margin-top: 2.5rem; border-top: 2px solid var(--ink); }
+.repos li { display: grid; gap: .5rem 2rem; padding: 1.75rem 0; border-bottom: 1px solid var(--line); }
+.repos h3 { font-size: 1.25rem; }
+.repos p { margin: 0; max-width: 38em; }
+.repos .tech { margin-top: .5rem; font-size: .8125rem; color: var(--dim); }
+.repos .links { display: flex; gap: 1.25rem; align-items: flex-start; font-weight: 700; }
+.more { margin: 1.75rem 0 0; }
+
+.contact { padding: clamp(3.5rem, 8vw, 6rem) 0; }
+.mail { margin: 1rem 0; font-size: clamp(1.125rem, 4.2vw, 2.25rem); font-weight: 800; }
+.contact p:not(.mail) { margin: 0; color: var(--dim); font-size: .875rem; }
+
+footer { border-top: 1px solid var(--line); padding: 1.75rem 0; font-size: .8125rem; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
+footer span:first-child { margin-right: auto; }
+
+@media (min-width: 56rem) {
+  .product .wrap { grid-template-columns: 5fr 6fr; }
+  .sdedit .wrap { grid-template-columns: 5fr 7fr; }
+  .castmatrix .wrap { grid-template-columns: 1fr 1fr; }
+  .repos li { grid-template-columns: 14rem 1fr 12rem; }
+  .repos .links { justify-content: flex-end; }
+}
+@media (max-width: 40rem) {
+  .top .wrap { flex-wrap: wrap; gap: .25rem 1.25rem; padding-block: .5rem; }
+  .top nav { order: 3; width: 100%; font-size: .8125rem; }
+  html { scroll-padding-top: 6rem; }
+  .works { flex-direction: column; }
+  .works a { min-height: 6.5rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .works li, .hole { transition: none; }
+  .works li:hover, .works li:focus-within { flex-grow: 1; }
+}
