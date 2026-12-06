@@ -95,6 +95,7 @@ details p { color: var(--dim); }
 .shots { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(45%, 10rem), 1fr)); gap: 1rem; margin: 1.5rem 0; }
 .shots img { width: 100%; border: 1px solid var(--line); }
 .shot { width: min(100%, 15rem); margin: 1.5rem 0; border: 1px solid var(--line); }
+.shot.wide { width: min(100%, 30rem); }
 
 footer { border-top: 1px solid var(--line); padding: 2rem 0 3rem; font-size: .8125rem; }
 footer .wrap { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
@@ -104,6 +105,7 @@ footer .wrap > :first-child { margin-right: auto; color: var(--dim); }
   .hero .wrap { grid-template-columns: minmax(0, 1fr) 18rem; gap: 5rem; }
   .ideas { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .states { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .shots { grid-template-columns: repeat(5, minmax(0, 1fr)); }
   .anomaly { max-width: none; }
   .support-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); }
 }
