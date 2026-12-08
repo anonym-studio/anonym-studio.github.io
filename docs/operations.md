@@ -32,7 +32,7 @@ MIT 以外のライセンスを載せる場合は、欄の説明文「いずれ�
 
 | 出来事 | 直す場所 |
 | --- | --- |
-| MOTONE が App Store で公開された | `index.html` の MOTONE の「状況」とリンク。`motone/index.html` の `.status` |
+| MOTONE の App Store の URL や価格が変わった | `index.html` と `motone/index.html` の App Store ボタン、「状況」、`.status` |
 | MOTONE の版が大きく変わった | `motone/index.html` の映像、版の表記、章の時刻 |
 | C23 の App Store の URL や価格が変わった | `index.html` と `c23/index.html` の App Store ボタン、「状況」「価格」、`.status` |
 | C23 の操作や仕様が変わった | `c23/index.html`、`c23/manual.html`、必要なら `c23/privacy.html` と画面写真 |

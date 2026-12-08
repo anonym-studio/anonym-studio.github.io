@@ -125,9 +125,11 @@ OS 標準のゴシック体を使う。ワードマーク「ANONYM」はイン�
 - 映像は自動再生しない（音と画面の乱れの演出があるため）。
 - 素材と原稿の元は C23 リポジトリの `docs/assets/`。画面写真は幅 600px の JPEG、映像は幅 540px の H.264（約 8MB）に変換して `c23/assets/` に置く。プライバシーポリシーは `privacy_policy.md` の本文を使う。内容を変えるときは両方を直す。画面写真は起動画面 5 枚（`screens/`）と、ストア用の `store/` から状態ごとに選ぶ。「固体」の写真だけは `store/` に該当がなく、以前のものを使っている。更新原稿は `site_update.md`。
 
+MOTONE は 2026-12-08 に App Store で公開された（無料）。日本語表示では <https://apps.apple.com/jp/app/motone/id6842871658>、英語表示では <https://apps.apple.com/us/app/motone/id6842871658> に向ける。
+
 ## 9. MOTONE の紹介映像
 
-`motone/index.html` の `#video` に、App Store の審査に添付した実機の映像を載せている。
+`motone/index.html` の `#video` に、App Store の審査に提出した実機の映像を載せている。
 
 - 元の映像はリポジトリ外で管理する。冒頭のホーム画面（約2秒）を切り落とし、幅 540px の H.264 に変換して `motone/assets/video/play.mp4` に置く。
 - 自動再生しない。
