@@ -88,6 +88,7 @@ details p { color: var(--dim); }
 .prose h1 { margin-bottom: 1rem; }
 .prose h2 { font-size: 1.2rem; margin: 3rem 0 1rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
 .prose h3 { font-size: 1rem; margin: 2rem 0 .5rem; }
+.prose kbd.long { white-space: normal; }
 .prose li { margin: .25rem 0; }
 .prose kbd { font-family: var(--mono); font-size: .875em; border: 1px solid var(--line); padding: 0 .35rem; white-space: nowrap; }
 .toc { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0; margin: 2rem 0 0; font-size: .875rem; }
