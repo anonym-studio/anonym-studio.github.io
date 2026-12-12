@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#000000">
+<title>C23 Web デモ（テスト版）</title>
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<style>
+  :root { --green: #38ff70; --cyan: #2ee0f5; --red: #ff3847; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  [hidden] { display: none !important; }
+  html, body { height: 100%; overflow: hidden; background: #000; color: var(--green);
+    font-family: Menlo, ui-monospace, SFMono-Regular, monospace; overscroll-behavior: none; }
+  body { user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+  canvas { position: fixed; inset: 0; width: 100%; height: 100%; touch-action: none; display: block;
+    /* 照準カーソル。黒い縁取りで、明るい形の上でも見えるようにする。中心は 1px の点だけで、隠さない */
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' fill='none'%3E%3Cpath d='M12 3v6M12 15v6M3 12h6M15 12h6' stroke='%23000' stroke-width='3' stroke-linecap='square'/%3E%3Cpath d='M12 3v6M12 15v6M3 12h6M15 12h6' stroke='%2338ff70' stroke-width='1' stroke-linecap='square'/%3E%3Ccircle cx='12' cy='12' r='1.75' fill='%23000'/%3E%3Ccircle cx='12' cy='12' r='.75' fill='%23fff'/%3E%3C/svg%3E") 12 12, crosshair; }
+  button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+  button:focus-visible { outline: 1px solid var(--cyan); outline-offset: 2px; }
+  #boot { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 1.25rem; padding: 1.5rem; text-align: center; background: #000; font-size: .8125rem; line-height: 1.7; }
+  #resume { min-height: 1.7em; color: var(--cyan); }
+  pre { font: inherit; line-height: 1.15; font-size: clamp(.625rem, 3.4vw, 1rem); text-align: left; }
+  #start { border: 1px solid var(--green); padding: .75rem 1.5rem; }
+  #boot-audio { color: var(--cyan); padding: .5rem; }
+  .note { color: #8a8a8a; font-size: .75rem; max-width: 34rem; }
+  #hud { position: fixed; top: 0; left: 0; right: 0; pointer-events: none; text-shadow: 0 0 4px #000; font-size: .6875rem;
+    padding: calc(env(safe-area-inset-top) + .5rem) calc(env(safe-area-inset-right) + .75rem) .5rem calc(env(safe-area-inset-left) + .75rem); }
+  #status.anomaly, #menu-status.anomaly { color: var(--red); }
+
+  /* コマンドバー */
+  #dock { position: fixed; left: 50%; bottom: calc(env(safe-area-inset-bottom) + 1rem); transform: translateX(-50%);
+    display: flex; flex-direction: column; align-items: center; gap: .5rem; transition: opacity .6s; }
+  #dock.idle:not(:focus-within) { opacity: .3; }
+  #meter { font-size: .625rem; letter-spacing: .08em; white-space: pre; background: rgba(0, 0, 0, .75); padding: .2rem .5rem; }
+  #meter.critical { color: #fff; opacity: 1; }
+  .row { display: flex; gap: .625rem; }
+  .cmd { border: 1px solid rgba(56, 255, 112, .65); background: rgba(0, 0, 0, .75); padding: .75rem 1rem;
+    font-size: .6875rem; font-weight: bold; white-space: nowrap; }
+  .cmd:hover { background: rgba(56, 255, 112, .16); }
+  .cmd.red { color: var(--red); border-color: rgba(255, 56, 71, .65); }
+  .cmd.red:hover { background: rgba(255, 56, 71, .16); }
+  .cmd.dim { color: rgba(56, 255, 112, .55); border-color: rgba(56, 255, 112, .35); }
+  kbd { font: inherit; font-weight: normal; opacity: .55; margin-left: .5rem; }
+
+  /* システムメニュー */
+  #menu { position: fixed; inset: 0; display: flex; align-items: flex-end; justify-content: center;
+    padding: 1rem 1rem calc(env(safe-area-inset-bottom) + 1.75rem); background: rgba(0, 0, 0, .42); }
+  .panel { width: min(100%, 32.5rem); max-height: 100%; overflow-y: auto; display: flex; flex-direction: column; gap: .75rem; padding: 1rem;
+    border: 1px solid rgba(56, 255, 112, .35);
+    background: repeating-linear-gradient(to bottom, rgba(56, 255, 112, .045) 0 1px, transparent 1px 4px), rgba(0, 0, 0, .9); }
+  .panel .row > .cmd { flex: 1; }
+  .panel .row > .narrow { flex: 0 0 2.75rem; padding-inline: 0; }
+  #menu-status { font-size: .625rem; opacity: .55; }
+  #guide { border-top: 1px solid rgba(56, 255, 112, .35); padding-top: .75rem; font-size: .6875rem; line-height: 1.8; }
+  #guide div { display: grid; grid-template-columns: 9.5rem 1fr; gap: .5rem; }
+  #guide dd { color: #b8b8b8; }
+
+  /* タッチ端末: 進化はジェスチャーで行うので、MENU だけを出す */
+  @media (hover: none), (pointer: coarse) {
+    #dock .desktop, kbd { display: none; }
+    #dock { left: auto; right: calc(env(safe-area-inset-right) + .75rem); transform: none; align-items: flex-end; }
+  }
+</style>
+</head>
+<body>
+<canvas id="view" aria-label="C23 の生成映像。タップやドラッグで反応します"></canvas>
+
+<div id="hud" hidden>
+  <span id="status"></span>
+</div>
+
+<nav id="dock" aria-label="コマンド" hidden>
+  <span id="meter" aria-hidden="true"></span>
+  <div class="row">
+    <button class="cmd desktop" id="dock-evolve" type="button">EVOLVE<kbd>E</kbd></button>
+    <button class="cmd red desktop" id="dock-anomaly" type="button">ANOMALY<kbd>A</kbd></button>
+    <button class="cmd" id="dock-menu" type="button" aria-haspopup="dialog">MENU<kbd>ESC</kbd></button>
+  </div>
+</nav>
+
+<div id="menu" role="dialog" aria-modal="true" aria-label="システムメニュー" hidden>
+  <div class="panel">
+    <p id="menu-status"></p>
+    <div class="row">
+      <button class="cmd" id="menu-evolve" type="button">EVOLVE</button>
+      <button class="cmd red" id="menu-anomaly" type="button">ANOMALY</button>
+      <button class="cmd" id="menu-guide" type="button" aria-expanded="false" aria-controls="guide">GUIDE</button>
+    </div>
+    <div class="row">
+      <button class="cmd" id="menu-audio" type="button">AUDIO:ON</button>
+      <button class="cmd" id="menu-full" type="button">FULLSCREEN</button>
+      <button class="cmd dim narrow" id="menu-close" type="button" aria-label="閉じる">×</button>
+    </div>
+    <dl id="guide" hidden>
+      <div><dt>CLICK / TAP</dt><dd>反応して波紋が広がる</dd></div>
+      <div><dt>DRAG</dt><dd>押し続けると進化が早まる</dd></div>
+      <div><dt>E / 2本指 ← →</dt><dd>強制進化</dd></div>
+      <div><dt>A / 2本指 ↑</dt><dd>アノマリーを発生させる</dd></div>
+      <div><dt>ESC / 2本指 ↓</dt><dd>このメニュー（PC は右クリックでも開く）</dd></div>
+      <div><dt>M</dt><dd>音のオン・オフ</dd></div>
+    </dl>
+  </div>
+</div>
+
+<main id="boot">
+  <p id="resume"></p>
+  <pre aria-label="C23"> ██████╗██████╗ ██████╗
+██╔════╝╚════██╗╚════██╗
+██║      █████╔╝ █████╔╝
+██║     ██╔═══╝  ╚═══██╗
+╚██████╗███████╗██████╔╝
+ ╚═════╝╚══════╝╚═════╝</pre>
+  <button id="start" type="button">TAP TO START</button>
+  <button id="boot-audio" type="button">AUDIO:ON // TAP TO MUTE</button>
+  <p class="note">テスト版の Web デモです。音が出ます。<br>
+    操作方法は、開始後の MENU → GUIDE で確認できます。</p>
+  <noscript><p class="note">このデモには JavaScript が必要です。</p></noscript>
+</main>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
