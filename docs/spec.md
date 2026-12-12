@@ -1,6 +1,6 @@
 # サイト仕様
 
-最終更新: 2026-12-11
+最終更新: 2026-12-12
 
 ## 1. 目的
 
@@ -17,7 +17,8 @@
 | 1 | MOTONE | 非公開 | `/motone/`（このリポジトリ） | 公式サイト、マニュアル、プライバシーポリシー |
 | 2 | sdedit | 公開 | `/sdedit/ja/`、`/sdedit/en/`（sdedit リポジトリ） | 公式サイト、GitHub リポジトリ、最新リリース |
 | 3 | C23 | 非公開 | `/c23/`（このリポジトリ） | 公式サイト、マニュアル、プライバシーポリシー |
-| 4 | CastMatrix | 非公開 | <https://castmatrix.biz/>（別ホスティング） | 公式サイトのみ |
+| 4 | EMITTER | 公開 | `/emitter/`（emitter リポジトリ） | ブラウザで開くのみ（リポジトリへのリンクは置かない） |
+| 5 | CastMatrix | 非公開 | <https://castmatrix.biz/>（別ホスティング） | 公式サイトのみ |
 
 非公開リポジトリのプロダクトには、リポジトリへのリンクを置かない。
 
@@ -39,8 +40,8 @@
 | 順 | セクション | アンカー | 内容 |
 | --- | --- | --- | --- |
 | 1 | ヘッダー | — | スタジオ名、ページ内ナビ、言語切り替え |
-| 2 | ヒーロー | — | ワードマーク、一文の説明（日本語表示でも英語のみ）、4プロダクトの目次 |
-| 3 | プロダクト | `#products`、`#motone`、`#sdedit`、`#c23`、`#castmatrix` | 1件につき1つの帯。名称、見出し、説明、3項目の要点、リンク、画像 |
+| 2 | ヒーロー | — | ワードマーク、一文の説明（日本語表示でも英語のみ）、5プロダクトの目次 |
+| 3 | プロダクト | `#products`、`#motone`、`#sdedit`、`#c23`、`#emitter`、`#castmatrix` | 1件につき1つの帯。名称、見出し、説明、3項目の要点、リンク、画像 |
 | 4 | オープンソース | `#oss` | 名称、説明、使用技術、リンクの一覧 |
 | 5 | お問い合わせ | `#contact` | メールアドレス |
 | 6 | フッター | — | 著作権表示、GitHub、MOTONE と C23 のプライバシーポリシー |
@@ -61,6 +62,7 @@
 | MOTONE | `--motone` / `--motone-accent` | `#0c0d1f` / `#ff9f0a` |
 | sdedit | `--sdedit` / `--sdedit-accent` | `#dcefe9` / `#126f60` |
 | C23 | `--c23` / `--c23-accent` | `#000000` / `#38ff70` |
+| EMITTER | `--emitter` / `--emitter-accent` | `#16202b` / `#a9d8ec` |
 | CastMatrix | `--castmatrix` / `--castmatrix-accent` | `#10223a` / `#22d3ee` |
 
 ### 書体
@@ -76,7 +78,7 @@ OS 標準のゴシック体を使う。ワードマーク「ANONYM」はイン�
 ### 画面幅と操作
 
 - 56rem 以上: プロダクトの帯と一覧を横並びにする。
-- 64rem 以下: ヒーローの目次を2列にする。
+- 64rem 以下: ヒーローの目次を2段（3件と2件）にする。
 - 40rem 以下: ヒーローの目次を縦に並べ、ナビを2段目に置く。
 - キーボード操作時はフォーカス枠を表示し、本文へ移動するリンクを置く。
 - 「視差効果を減らす」の設定時は、移動と変形のアニメーションを止める。
@@ -107,6 +109,7 @@ OS 標準のゴシック体を使う。ワードマーク「ANONYM」はイン�
 | `assets/img/sdedit-ja.png`、`sdedit-en.png` | sdedit リポジトリの `assets/img/img05-ja.png`、`img05.png` |
 | `assets/img/sdedit-icon.png` | sdedit リポジトリの `assets/img/icon.png` を 128px に縮小 |
 | `assets/img/castmatrix.jpg` | CastMatrix 公式サイトの OG 画像を JPEG に変換 |
+| `assets/img/emitter.jpg` | EMITTER の公開ページの画面（1200×630）。いまは仮の画像 |
 | `assets/img/og.png` | このサイトの OG 画像（1200×630） |
 | `assets/icon.svg` | このサイトのファビコン |
 

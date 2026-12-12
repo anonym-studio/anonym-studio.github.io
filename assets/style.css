@@ -12,6 +12,8 @@
   --sdedit-accent: #126f60;
   --c23: #000;
   --c23-accent: #38ff70;
+  --emitter: #16202b;
+  --emitter-accent: #a9d8ec;
   --castmatrix: #10223a;
   --castmatrix-accent: #22d3ee;
   --sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", Meiryo, sans-serif;
@@ -55,17 +57,19 @@ html:not(.js) .lang { display: none; }
 .works li { flex: 1 1 0; display: flex; transition: flex-grow .35s ease; }
 .works li:hover, .works li:focus-within { flex-grow: 1.45; }
 .works a { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; gap: .25rem; min-height: 11rem; padding: 1.25rem; text-decoration: none; }
-.works b { font-size: clamp(1.375rem, 2.6vw, 2rem); line-height: 1.2; }
+.works b { font-size: clamp(1.25rem, 2.2vw, 1.75rem); line-height: 1.2; }
 .works span { font-size: .875rem; line-height: 1.6; }
 .work-motone a { background: var(--motone); color: var(--motone-accent); }
 .work-sdedit a { background: var(--sdedit-accent); color: var(--paper); }
 .work-c23 a { background: var(--c23); color: var(--c23-accent); }
+.work-emitter a { background: var(--emitter); color: var(--emitter-accent); }
 .work-castmatrix a { background: var(--castmatrix); color: var(--castmatrix-accent); }
 .works a:focus-visible { outline-color: var(--ink); }
 /* 選んでいる作品の色が、ワードマークの O に入る。 */
 .hero:has(.work-motone:hover, .work-motone:focus-within) .hole { fill: var(--motone-accent); }
 .hero:has(.work-sdedit:hover, .work-sdedit:focus-within) .hole { fill: var(--sdedit-accent); }
 .hero:has(.work-c23:hover, .work-c23:focus-within) .hole { fill: var(--c23-accent); }
+.hero:has(.work-emitter:hover, .work-emitter:focus-within) .hole { fill: var(--emitter-accent); }
 .hero:has(.work-castmatrix:hover, .work-castmatrix:focus-within) .hole { fill: var(--castmatrix-accent); }
 
 /* プロダクト: それぞれの公式サイトの配色で帯にする */
@@ -98,6 +102,9 @@ html:not(.js) .lang { display: none; }
 .c23 .name { color: var(--c23-accent); font-family: Menlo, ui-monospace, SFMono-Regular, Consolas, monospace; }
 .c23 .name img { border-radius: 19%; border: 1px solid var(--rule); }
 
+.product.emitter { background: var(--emitter); color: #e6f0f6; --soft: #9db2c2; --rule: rgba(169, 216, 236, .22); --accent: var(--emitter-accent); --on-accent: #0b141c; }
+.emitter .name { color: var(--emitter-accent); letter-spacing: .08em; }
+
 .product.castmatrix { background: var(--castmatrix); color: #eef4fb; --soft: #a9bbd1; --rule: rgba(238, 244, 251, .18); --accent: var(--castmatrix-accent); --on-accent: #06202a; }
 .art img { width: 100%; }
 
@@ -124,13 +131,13 @@ footer span:first-child { margin-right: auto; }
 @media (min-width: 56rem) {
   .product .wrap { grid-template-columns: 5fr 6fr; }
   .sdedit .wrap { grid-template-columns: 5fr 7fr; }
-  .c23 .wrap, .castmatrix .wrap { grid-template-columns: 1fr 1fr; }
+  .c23 .wrap, .emitter .wrap, .castmatrix .wrap { grid-template-columns: 1fr 1fr; }
   .repos li { grid-template-columns: 14rem 1fr 12rem; }
   .repos .links { justify-content: flex-end; }
 }
 @media (max-width: 64rem) {
   .works { flex-wrap: wrap; }
-  .works li { flex-basis: 40%; }
+  .works li { flex-basis: 30%; }
 }
 @media (max-width: 40rem) {
   .top .wrap { flex-wrap: wrap; gap: .25rem 1.25rem; padding-block: .5rem; }

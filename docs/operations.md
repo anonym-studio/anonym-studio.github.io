@@ -40,6 +40,7 @@ MIT 以外のライセンスを載せる場合は、欄の説明文「いずれ�
 | sdedit が正式版になった、対応 OS やライセンスが変わった | `index.html` の sdedit の要点 |
 | sdedit の画面が大きく変わった | `assets/img/sdedit-*.png` を差し替える |
 | CastMatrix の対象、提供形態、URL が変わった | `index.html` の CastMatrix の帯 |
+| EMITTER の操作、対応環境、見た目が変わった | `index.html` の EMITTER の帯、`assets/img/emitter.jpg` |
 | 公開リポジトリを非公開にした、削除した | `index.html` の該当項目とリンク |
 | ページを追加、削除した | `sitemap.xml`。プライバシーポリシーは載せず、ページに `noindex` を指定する |
 
