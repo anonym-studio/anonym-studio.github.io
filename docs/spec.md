@@ -17,7 +17,7 @@
 | 1 | MOTONE | 非公開 | `/motone/`（このリポジトリ） | 公式サイト、マニュアル、プライバシーポリシー |
 | 2 | sdedit | 公開 | `/sdedit/ja/`、`/sdedit/en/`（sdedit リポジトリ） | 公式サイト、GitHub リポジトリ、最新リリース |
 | 3 | C23 | 非公開 | `/c23/`（このリポジトリ） | 公式サイト、マニュアル、プライバシーポリシー |
-| 4 | EMITTER | 公開 | `/emitter/`（emitter リポジトリ） | ブラウザで開くのみ（リポジトリへのリンクは置かない） |
+| 4 | EMITTER | 公開 | <https://emitter.pages.dev/>（別ホスティング） | ブラウザで開くのみ（リポジトリへのリンクは置かない） |
 | 5 | VOLDZ | 非公開 | <https://voldz.pages.dev/>（別ホスティング） | ブラウザで開くのみ |
 | 6 | CastMatrix | 非公開 | <https://castmatrix.biz/>（別ホスティング） | 公式サイトのみ |
 
