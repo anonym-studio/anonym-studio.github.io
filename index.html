@@ -14,8 +14,9 @@
 <meta property="og:image" content="https://anonym-studio.github.io/assets/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=2">
 <script src="assets/site.js"></script>
+<script src="assets/film.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main"><span class="ja">本文へ移動</span><span class="en" lang="en">Skip to content</span></a>
@@ -87,6 +88,16 @@
       </a>
     </li>
   </ul>
+</div>
+
+<div class="film">
+  <video poster="assets/img/studio-video.jpg" width="1920" height="1080" muted loop playsinline controls preload="none" aria-label="ANONYM STUDIO">
+    <source src="assets/video/studio-720.mp4" type="video/mp4">
+  </video>
+  <div class="film-controls" hidden>
+    <button type="button"><span class="when-off"><span class="ja">音を出す</span><span class="en" lang="en">Sound on</span></span><span class="when-on"><span class="ja">音を消す</span><span class="en" lang="en">Sound off</span></span></button>
+    <button type="button"><span class="when-off"><span class="ja">再生</span><span class="en" lang="en">Play</span></span><span class="when-on"><span class="ja">一時停止</span><span class="en" lang="en">Pause</span></span></button>
+  </div>
 </div>
 
 <div id="products">
@@ -184,7 +195,10 @@
       </p>
     </div>
     <figure class="art">
-      <img src="assets/img/emitter.jpg" width="1200" height="630" loading="lazy" alt="EMITTER の画面。青白い立体の群れが黒い空間に浮かんでいる" data-alt-ja="EMITTER の画面。青白い立体の群れが黒い空間に浮かんでいる" data-alt-en="EMITTER: a cluster of pale blue solids floating in black space">
+      <a class="trailer" href="https://www.youtube.com/watch?v=QgwJS_vCeFs" data-video="QgwJS_vCeFs" data-name="EMITTER">
+        <img src="assets/img/emitter-video.jpg" width="1280" height="720" loading="lazy" alt="EMITTER の映像。緑の立体の群れが黒い空間に広がっている" data-alt-ja="EMITTER の映像。緑の立体の群れが黒い空間に広がっている" data-alt-en="EMITTER video: a swarm of green solids spreading through black space">
+        <span class="play"><span class="ja">映像を再生（60秒、YouTube）</span><span class="en" lang="en">Play video (60 s, YouTube)</span></span>
+      </a>
     </figure>
   </div>
 </section>
@@ -206,7 +220,10 @@
       </p>
     </div>
     <figure class="art">
-      <img src="assets/img/voldz.jpg" width="1200" height="630" loading="lazy" alt="VOLDZ のプレイ画面。琥珀色の巨大オブジェクトと、光るターゲット" data-alt-ja="VOLDZ のプレイ画面。琥珀色の巨大オブジェクトと、光るターゲット" data-alt-en="VOLDZ gameplay: a huge amber object with glowing targets">
+      <a class="trailer" href="https://www.youtube.com/watch?v=mWHv0OiGREI" data-video="mWHv0OiGREI" data-name="VOLDZ">
+        <img src="assets/img/voldz-video.jpg" width="1280" height="720" loading="lazy" alt="VOLDZ の映像。琥珀色の巨大オブジェクトをレーザーで撃っている" data-alt-ja="VOLDZ の映像。琥珀色の巨大オブジェクトをレーザーで撃っている" data-alt-en="VOLDZ video: lasers hitting a huge amber object">
+        <span class="play"><span class="ja">映像を再生（60秒、YouTube）</span><span class="en" lang="en">Play video (60 s, YouTube)</span></span>
+      </a>
     </figure>
   </div>
 </section>

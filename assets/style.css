@@ -76,6 +76,16 @@ html:not(.js) .lang { display: none; }
 .hero:has(.work-voldz:hover, .work-voldz:focus-within) .hole { fill: var(--voldz-accent); }
 .hero:has(.work-castmatrix:hover, .work-castmatrix:focus-within) .hole { fill: var(--castmatrix-accent); }
 
+/* スタジオ紹介の動画。地の色が同じなので、枠を付けずに画面の幅で置く */
+.film { position: relative; }
+.film video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
+.film-controls { position: absolute; right: clamp(.5rem, 2vw, 1.5rem); bottom: clamp(.5rem, 2vw, 1.5rem); display: flex; gap: .5rem; }
+.film-controls[hidden] { display: none; }
+.film button { background: var(--ink); color: var(--paper); border: 1px solid var(--paper); font: inherit; font-size: .8125rem; line-height: 1.6; padding: .3rem .75rem; cursor: pointer; }
+.film button:hover { background: var(--paper); color: var(--ink); border-color: var(--ink); }
+.film button:focus-visible { outline-color: var(--paper); box-shadow: 0 0 0 6px var(--ink); }
+.film button[data-on="true"] .when-off, .film button:not([data-on="true"]) .when-on { display: none; }
+
 /* プロダクト: それぞれの公式サイトの配色で帯にする */
 .product { padding: clamp(3.5rem, 8vw, 7rem) 0; }
 .product .wrap { display: grid; gap: clamp(2.5rem, 5vw, 4.5rem); align-items: center; }
@@ -114,6 +124,11 @@ html:not(.js) .lang { display: none; }
 
 .product.castmatrix { background: var(--castmatrix); color: #eef4fb; --soft: #a9bbd1; --rule: rgba(238, 244, 251, .18); --accent: var(--castmatrix-accent); --on-accent: #06202a; }
 .art img { width: 100%; }
+.trailer { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; }
+.play::before { content: ""; position: absolute; left: 50%; top: 50%; width: 4.5rem; height: 4.5rem; transform: translate(-50%, -50%); background: rgba(0, 0, 0, .8); }
+.play::after { content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-42%, -50%); border-left: 1.75rem solid var(--accent); border-block: 1.0625rem solid transparent; }
+.play > span { position: absolute; left: 0; bottom: 0; padding: .25rem .75rem; background: rgba(0, 0, 0, .8); color: #fff; font-size: .75rem; line-height: 1.6; }
+.trailer:hover .play::before, .trailer:hover .play > span { background: #000; }
 
 /* オープンソース: 作品の帯とは別の枠。一覧として静かに並べる */
 .oss { background: var(--paper); padding: clamp(3.5rem, 8vw, 6rem) 0; }

@@ -40,9 +40,10 @@ MIT 以外のライセンスを載せる場合は、欄の説明文「いずれ�
 | sdedit が正式版になった、対応 OS やライセンスが変わった | `index.html` の sdedit の要点 |
 | sdedit の画面が大きく変わった | `assets/img/sdedit-*.png` を差し替える |
 | CastMatrix の対象、提供形態、URL が変わった | `index.html` の CastMatrix の帯 |
-| EMITTER の操作、対応環境、見た目が変わった | `index.html` の EMITTER の帯、`assets/img/emitter.jpg` |
-| VOLDZ の操作、対応環境、URL、見た目が変わった | `index.html` の VOLDZ の帯、`assets/img/voldz.jpg`。原稿は voldz リポジトリの `docs/site/` |
+| EMITTER の操作、対応環境、見た目が変わった | `index.html` の EMITTER の帯、`assets/img/emitter-video.jpg`、YouTube の動画 |
+| VOLDZ の操作、対応環境、URL、見た目が変わった | `index.html` の VOLDZ の帯、`assets/img/voldz-video.jpg`、YouTube の動画。原稿は voldz リポジトリの `docs/site/` |
 | 公開リポジトリを非公開にした、削除した | `index.html` の該当項目とリンク |
+| スタジオ紹介の動画を差し替えた | `assets/video/`、`assets/img/studio-video.jpg`（[仕様](spec.md#10-トップページの動画)） |
 | ページを追加、削除した | `sitemap.xml`。プライバシーポリシーは載せず、ページに `noindex` を指定する |
 
 価格やバージョン番号のように頻繁に変わる値は、トップページに書かず、各公式サイトに任せる。MOTONE の「無料」は例外として書いている。
