@@ -109,7 +109,7 @@ OS 標準のゴシック体を使う。ワードマーク「ANONYM」はイン�
 
 | ファイル | 出所 |
 | --- | --- |
-| `assets/img/sdedit-ja.png`、`sdedit-en.png` | sdedit リポジトリの `assets/img/img05-ja.png`、`img05.png` |
+| `assets/img/sdedit-ja.png`、`sdedit-en.png` | sdedit リポジトリの `assets/img/img05-ja.png`、`img05.png`（v0.1.6 で更新） |
 | `assets/img/sdedit-icon.png` | sdedit リポジトリの `assets/img/icon.png` を 128px に縮小 |
 | `assets/img/castmatrix.jpg` | CastMatrix 公式サイトの OG 画像を JPEG に変換 |
 | `assets/img/emitter-video.jpg`、`voldz-video.jpg` | YouTube の各動画のサムネイル（1280×720） |
