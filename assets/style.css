@@ -10,6 +10,8 @@
   --motone-accent: #ff9f0a;
   --sdedit: #dcefe9;
   --sdedit-accent: #126f60;
+  --latent: #24234c;
+  --latent-accent: #b5a3f7;
   --c23: #000;
   --c23-accent: #38ff70;
   --emitter: #16202b;
@@ -63,6 +65,7 @@ html:not(.js) .lang { display: none; }
 .works span { font-size: .875rem; line-height: 1.6; }
 .work-motone a { background: var(--motone); color: var(--motone-accent); }
 .work-sdedit a { background: var(--sdedit-accent); color: var(--paper); }
+.work-latent a { background: var(--latent); color: var(--latent-accent); }
 .work-c23 a { background: var(--c23); color: var(--c23-accent); }
 .work-emitter a { background: var(--emitter); color: var(--emitter-accent); }
 .work-voldz a { background: var(--voldz); color: var(--voldz-accent); }
@@ -71,6 +74,7 @@ html:not(.js) .lang { display: none; }
 /* 選んでいる作品の色が、ワードマークの O に入る。 */
 .hero:has(.work-motone:hover, .work-motone:focus-within) .hole { fill: var(--motone-accent); }
 .hero:has(.work-sdedit:hover, .work-sdedit:focus-within) .hole { fill: var(--sdedit-accent); }
+.hero:has(.work-latent:hover, .work-latent:focus-within) .hole { fill: var(--latent-accent); }
 .hero:has(.work-c23:hover, .work-c23:focus-within) .hole { fill: var(--c23-accent); }
 .hero:has(.work-emitter:hover, .work-emitter:focus-within) .hole { fill: var(--emitter-accent); }
 .hero:has(.work-voldz:hover, .work-voldz:focus-within) .hole { fill: var(--voldz-accent); }
@@ -111,6 +115,8 @@ html:not(.js) .lang { display: none; }
 
 .product.sdedit { background: var(--sdedit); color: #152b37; --soft: #40606a; --rule: rgba(21, 43, 55, .2); --accent: var(--sdedit-accent); --on-accent: #fff; }
 .window img { width: 100%; border-radius: .75rem; box-shadow: 0 1.5rem 3rem -1.5rem rgba(13, 55, 47, .55); }
+
+.product.latent { background: var(--latent); color: #f4f1ff; --soft: #b9b5d8; --rule: rgba(181, 163, 247, .26); --accent: var(--latent-accent); --on-accent: #1c1740; }
 
 .product.c23 { background: var(--c23); color: #d9ffe4; --soft: #8fbc9d; --rule: rgba(56, 255, 112, .3); --accent: var(--c23-accent); --on-accent: #000; }
 .c23 .name { color: var(--c23-accent); font-family: Menlo, ui-monospace, SFMono-Regular, Consolas, monospace; }
@@ -153,7 +159,8 @@ footer span:first-child { margin-right: auto; }
 @media (min-width: 56rem) {
   .product .wrap { grid-template-columns: 5fr 6fr; }
   .sdedit .wrap { grid-template-columns: 5fr 7fr; }
-  .c23 .wrap, .emitter .wrap, .voldz .wrap, .castmatrix .wrap { grid-template-columns: 1fr 1fr; }
+  .works li { flex-basis: 22%; }
+  .latent .wrap, .c23 .wrap, .emitter .wrap, .voldz .wrap, .castmatrix .wrap { grid-template-columns: 1fr 1fr; }
   .repos li { grid-template-columns: 14rem 1fr 12rem; }
   .repos .links { justify-content: flex-end; }
 }

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ja" data-title-ja="Latent オンラインマニュアル" data-title-en="Latent Online Manual">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Latent オンラインマニュアル</title>
+<meta name="description" content="Mac にある動画を iPhone、iPad、Apple TV で見るアプリ Latent の使い方。 How to use Latent.">
+<meta name="theme-color" content="#161632">
+<link rel="canonical" href="https://anonym-studio.github.io/latent/manual.html">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/touch-icon.png">
+<link rel="stylesheet" href="assets/style.css">
+<script src="../assets/site.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./" data-keep aria-label="Latent"><img src="assets/logo.svg" alt="Latent" width="3370" height="1030"></a>
+    <nav>
+      <a href="./" data-keep><span class="ja">トップ</span><span class="en" lang="en">Home</span></a>
+      <a href="manual.html" data-keep aria-current="page"><span class="ja">マニュアル</span><span class="en" lang="en">Manual</span></a>
+      <a href="./#support" data-keep><span class="ja">サポート</span><span class="en" lang="en">Support</span></a>
+    </nav>
+    <button class="lang" type="button"><span class="ja" lang="en">English</span><span class="en" lang="ja">日本語</span></button>
+  </div>
+</header>
+<main>
+<div class="wrap page-head">
+  <h1><span class="ja">オンラインマニュアル</span><span class="en" lang="en">Online manual</span></h1>
+  <p class="ja">公開準備中の版をもとにしています。公開までに変わることがあります。</p>
+<p class="en" lang="en">Based on a version still in preparation, and may change before release. The app is in Japanese, so button names are given in Japanese with a translation.</p>
+</div>
+<div class="wrap manual">
+<nav class="toc" aria-label="目次 / Contents"><ul>
+  <li><a href="#mac"><span class="ja">Macの準備</span><span class="en" lang="en">Set up your Mac</span></a></li>
+  <li><a href="#folders"><span class="ja">動画を登録する</span><span class="en" lang="en">Add your videos</span></a></li>
+  <li><a href="#connect"><span class="ja">端末をつなぐ</span><span class="en" lang="en">Connect a device</span></a></li>
+  <li><a href="#browse"><span class="ja">動画を探す</span><span class="en" lang="en">Find something to watch</span></a></li>
+  <li><a href="#play"><span class="ja">再生中の操作</span><span class="en" lang="en">Playback controls</span></a></li>
+  <li><a href="#playlists"><span class="ja">プレイリスト</span><span class="en" lang="en">Playlists</span></a></li>
+  <li><a href="#organise"><span class="ja">整理と見せ方</span><span class="en" lang="en">Organise and control access</span></a></li>
+  <li><a href="#storage"><span class="ja">保存先とバックアップ</span><span class="en" lang="en">Storage and backup</span></a></li>
+  <li><a href="#safety"><span class="ja">安全に使うために</span><span class="en" lang="en">Using it safely</span></a></li>
+  <li><a href="#trouble"><span class="ja">困ったとき</span><span class="en" lang="en">Troubleshooting</span></a></li>
+</ul></nav>
+<article class="prose">
+<section id="mac">
+<h2><span class="ja">Macの準備</span><span class="en" lang="en">Set up your Mac</span></h2>
+<p class="ja">Latentは、動画を届けるMacアプリと、見るためのiPhone、iPad、Apple TVのアプリを組み合わせて使います。先にMacを準備します。Appleシリコン搭載のMacと、macOS 14以降が必要です。</p>
+<p class="en" lang="en">Latent pairs a Mac app that serves your videos with an app for iPhone, iPad and Apple TV. Set up the Mac first. You need a Mac with Apple silicon and macOS 14 or later.</p>
+<ol>
+  <li><span class="ja"><kbd>Latent</kbd> を「アプリケーション」フォルダに入れて開きます。</span><span class="en" lang="en">Put <kbd>Latent</kbd> in your Applications folder and open it.</span></li>
+  <li><span class="ja">メニューバーのアイコンから <kbd>管理画面を開く</kbd> を選びます。</span><span class="en" lang="en">From the menu bar icon, choose <kbd lang="ja">管理画面を開く</kbd> (Open admin page).</span></li>
+</ol>
+<p class="ja">開くと、ログインするたびに自動で動くようになります。次の許可を求められたら、許可してください。後からは「システム設定」の「プライバシーとセキュリティ」で変えられます。</p>
+<p class="en" lang="en">Once opened, it runs every time you log in. Allow the following if asked. You can change them later in System Settings under Privacy &amp; Security.</p>
+<table>
+  <tr><th scope="row"><span class="ja">リムーバブルボリューム</span><span class="en" lang="en">Removable volumes</span></th><td><span class="ja">許可しないと、外付けドライブの動画が見つかりません</span><span class="en" lang="en">Without it, videos on external drives are not found</span></td></tr>
+  <tr><th scope="row"><span class="ja">ローカルネットワーク</span><span class="en" lang="en">Local network</span></th><td><span class="ja">許可しないと、アプリの一覧にMacが自動で出てきません</span><span class="en" lang="en">Without it, the Mac does not appear automatically in the app</span></td></tr>
+</table>
+<h3><span class="ja">メニューバーでできること</span><span class="en" lang="en">From the menu bar</span></h3>
+<ul>
+  <li><span class="ja"><kbd>サーバーを停止</kbd> で配信を止めます。次のログインでまた動きます。</span><span class="en" lang="en"><kbd lang="ja">サーバーを停止</kbd> (Stop server) stops playback to all devices. It starts again at your next login.</span></li>
+  <li><span class="ja"><kbd>Macを自動でスリープさせない</kbd> を選ぶと、メニューバーに出ている間はスリープしません。Macがスリープすると再生も止まります。</span><span class="en" lang="en"><kbd lang="ja">Macを自動でスリープさせない</kbd> (Keep this Mac awake) prevents sleep while the icon is in the menu bar. Playback stops if the Mac sleeps.</span></li>
+  <li><span class="ja"><kbd>メニューバーから消す</kbd> を選んでも、配信は続きます。</span><span class="en" lang="en"><kbd lang="ja">メニューバーから消す</kbd> (Remove from menu bar) hides the icon; videos are still served.</span></li>
+</ul>
+</section>
+
+<section id="folders">
+<h2><span class="ja">動画を登録する</span><span class="en" lang="en">Add your videos</span></h2>
+<ol>
+  <li><span class="ja">管理画面の <kbd>ライブラリ</kbd> で <kbd>フォルダを選ぶ…</kbd> を押し、動画のあるフォルダを選びます。</span><span class="en" lang="en">In the admin page under <kbd lang="ja">ライブラリ</kbd> (Libraries), press <kbd lang="ja">フォルダを選ぶ…</kbd> (Choose folder) and pick a folder of videos.</span></li>
+  <li><span class="ja">表示名を確かめて <kbd>登録してスキャン</kbd> を押します。</span><span class="en" lang="en">Check the display name and press <kbd lang="ja">登録してスキャン</kbd> (Add and scan).</span></li>
+</ol>
+<img class="shot" src="assets/img/admin-libraries.jpg" width="1400" height="995" loading="lazy" alt="管理画面のライブラリ" data-alt-ja="管理画面のライブラリ" data-alt-en="Libraries in the admin page">
+<p class="ja">登録したフォルダごとに、アプリのホームに並びます。中のフォルダも、そのままの形で開けます。並びは名前の順で、「第2話」は「第10話」より前に来ます。</p>
+<p class="en" lang="en">Each folder you add appears on the app’s home screen, and folders inside it keep their structure. Items are sorted by name, with numbers compared by value.</p>
+<ul>
+  <li><span class="ja">動画は読むだけで、書き換えたり移動したりはしません。</span><span class="en" lang="en">Videos are only read, never changed or moved.</span></li>
+  <li><span class="ja">登録済みのフォルダの中や、それを含む上のフォルダは登録できません。</span><span class="en" lang="en">You cannot add a folder inside, or containing, one already added.</span></li>
+  <li><span class="ja">後から入れた動画は、コピーが終わって1〜2分で一覧に出ます。</span><span class="en" lang="en">Videos added later appear a minute or two after copying finishes.</span></li>
+  <li><span class="ja">ファイルを移動や改名しても、中身が同じなら再生位置やお気に入りを引き継ぎます。</span><span class="en" lang="en">Moving or renaming a file keeps its playback position and favorite as long as the contents are the same.</span></li>
+</ul>
+<h3><span class="ja">字幕ファイルを使う</span><span class="en" lang="en">Using subtitle files</span></h3>
+<p class="ja">動画と同じフォルダに、動画と同じ名前で置きます。言語を付けることもできます。対応する形式はSRT、VTT、ASS、SSAです。</p>
+<p class="en" lang="en">Put the file in the same folder with the same name as the video, optionally with a language. SRT, VTT, ASS and SSA are supported.</p>
+<pre><code>第1話.mkv
+第1話.ja.srt</code></pre>
+<h3><span class="ja">登録をやめる</span><span class="en" lang="en">Removing a folder</span></h3>
+<p class="warn ja"><kbd>解除</kbd> を押しても動画ファイルは残りますが、そのライブラリの再生位置、お気に入り、プレイリストへの登録は消えます。ドライブを一時的に外すだけなら、解除は要りません。</p>
+<p class="warn en" lang="en"><kbd lang="ja">解除</kbd> (Remove) leaves the files alone but erases that library’s playback positions, favorites and playlist entries. There is no need to remove it just to unplug a drive.</p>
+</section>
+
+<section id="connect">
+<h2><span class="ja">端末をつなぐ</span><span class="en" lang="en">Connect a device</span></h2>
+<ol>
+  <li><span class="ja">端末をMacと同じネットワークにつなぎ、Latentを開きます。ローカルネットワークの利用を求められたら、許可します。</span><span class="en" lang="en">Join the same network as your Mac and open Latent. Allow local network access if asked.</span></li>
+  <li><span class="ja">一覧からMacを選びます。出てこないときは、<code>mac名.local</code> の形でアドレスを入力します。</span><span class="en" lang="en">Choose your Mac from the list. If it is missing, type its address in the form <code>mac-name.local</code>.</span></li>
+  <li><span class="ja">Macの管理画面の <kbd>端末</kbd> で <kbd>ペアリングコードを表示</kbd> を押します。</span><span class="en" lang="en">On the Mac, open <kbd lang="ja">端末</kbd> (Devices) in the admin page and press <kbd lang="ja">ペアリングコードを表示</kbd> (Show pairing code).</span></li>
+  <li><span class="ja">表示された6桁のコードを、アプリに入力します。</span><span class="en" lang="en">Type the six-digit code into the app.</span></li>
+</ol>
+<p class="ja">コードの有効期限は5分で、1台にだけ使えます。次からは自動でつながります。</p>
+<p class="en" lang="en">A code lasts five minutes and works for one device. After that, the app connects on its own.</p>
+<p class="ja">使わなくなった端末は、管理画面の「端末」で解除します。再生位置とお気に入りは、つないだすべての端末で共通です。</p>
+<p class="en" lang="en">Remove devices you no longer use from the same page. Playback positions and favorites are shared by every connected device.</p>
+</section>
+
+<section id="browse">
+<h2><span class="ja">動画を探す</span><span class="en" lang="en">Find something to watch</span></h2>
+<table>
+  <tr><th scope="row"><span class="ja">続きを再生</span><span class="en" lang="en">Continue</span></th><td><span class="ja">途中まで見た動画。最後に見たものから並びます</span><span class="en" lang="en">Videos you have started, most recent first</span></td></tr>
+  <tr><th scope="row"><span class="ja">ライブラリ</span><span class="en" lang="en">Libraries</span></th><td><span class="ja">プレイリストと、Macに登録したフォルダ</span><span class="en" lang="en">Playlists and the folders added on your Mac</span></td></tr>
+  <tr><th scope="row"><span class="ja">最近追加</span><span class="en" lang="en">Recently added</span></th><td><span class="ja">新しく見つかった動画</span><span class="en" lang="en">Newly found videos</span></td></tr>
+  <tr><th scope="row"><span class="ja">お気に入り</span><span class="en" lang="en">Favorites</span></th><td><span class="ja">詳細画面で「お気に入り」を押した動画</span><span class="en" lang="en">Videos you marked as favorites</span></td></tr>
+</table>
+<p class="ja">フォルダやプレイリストで「最初から順に再生」を押すと、先頭から続けて再生します。音声と字幕は動画の詳細画面で選べ、選んだ内容は動画ごとに覚えます。薄く表示された動画は、ドライブが外れているか、再生できない形式です。</p>
+<p class="en" lang="en">Inside a folder or playlist, 最初から順に再生 (Play all in order) starts from the top. Choose audio and subtitles on a video’s detail screen; they are remembered per video. Dimmed videos are on a disconnected drive or in an unsupported format.</p>
+</section>
+
+<section id="play">
+<h2><span class="ja">再生中の操作</span><span class="en" lang="en">Playback controls</span></h2>
+<h3><span class="ja">iPhoneとiPad</span><span class="en" lang="en">iPhone and iPad</span></h3>
+<table>
+  <tr><th scope="row"><span class="ja">左右にスワイプ</span><span class="en" lang="en">Swipe left or right</span></th><td><span class="ja">戻し、早送り。指を離したときに移動します</span><span class="en" lang="en">Rewind or skip ahead. Jumps when you lift your finger</span></td></tr>
+  <tr><th scope="row"><span class="ja">上下にスワイプ</span><span class="en" lang="en">Swipe up or down</span></th><td><span class="ja">アプリ内の音量を変える</span><span class="en" lang="en">Change the volume within the app</span></td></tr>
+  <tr><th scope="row"><span class="ja">タップ</span><span class="en" lang="en">Tap</span></th><td><span class="ja">ボタンを出す、消す</span><span class="en" lang="en">Show or hide the buttons</span></td></tr>
+  <tr><th scope="row"><span class="ja">右端、左端をダブルタップ</span><span class="en" lang="en">Double-tap the right or left edge</span></th><td><span class="ja">10秒送り、10秒戻し</span><span class="en" lang="en">Skip ahead or back 10 seconds</span></td></tr>
+  <tr><th scope="row"><span class="ja">最大化ボタン</span><span class="en" lang="en">Maximise button</span></th><td><span class="ja">端末を縦に持ったまま、横向きの全画面にする</span><span class="en" lang="en">Go full screen in landscape without turning the device</span></td></tr>
+</table>
+<p class="ja">再生速度（0.5〜2倍）、音声、字幕、AirPlay、ピクチャ・イン・ピクチャは画面のボタンから選びます。</p>
+<p class="en" lang="en">Speed (0.5× to 2×), audio, subtitles, AirPlay and Picture in Picture are available from the on-screen buttons.</p>
+<h3>Apple TV</h3>
+<p class="ja">Apple TVの標準の再生画面です。Siri Remoteで早送りや一時停止をします。</p>
+<p class="en" lang="en">Uses the standard Apple TV player. Seek and pause with the Siri Remote.</p>
+<p class="ja">アプリの設定で「続きを再生」をホーム画面に出せます。Latentをホーム画面の一番上の段に置いてください。題名と画像はホーム画面を見る人全員の目に入るので、初めはオフです。</p>
+<p class="en" lang="en">You can show videos you have started on the Home Screen from the app’s settings, with Latent placed in the top row. Titles and images are visible to anyone looking at the screen, so this is off by default.</p>
+<h3><span class="ja">続けて見る</span><span class="en" lang="en">Playing on</span></h3>
+<p class="ja">見終わると、5秒後に次の動画へ進みます。自動で進めないときは、アプリの設定で「次の動画を自動で再生」を切ります。</p>
+<p class="en" lang="en">The next video starts five seconds after one ends. Turn off 次の動画を自動で再生 (Autoplay next) in settings to stop this.</p>
+</section>
+
+<section id="playlists">
+<h2><span class="ja">プレイリスト</span><span class="en" lang="en">Playlists</span></h2>
+<p class="ja">管理画面の <kbd>プレイリスト</kbd>、またはiPhoneとiPadのアプリで作れます。Apple TVでは見るだけです。</p>
+<p class="en" lang="en">Create them under <kbd lang="ja">プレイリスト</kbd> (Playlists) in the admin page, or in the iPhone and iPad app. Apple TV can play them but not edit them.</p>
+<ul>
+  <li><span class="ja">作る: アプリのホームで <kbd>プレイリストを作る</kbd> を押します。</span><span class="en" lang="en">Create: press <kbd lang="ja">プレイリストを作る</kbd> (Create playlist) on the app’s home screen.</span></li>
+  <li><span class="ja">動画を入れる: 一覧で動画を長押しするか、詳細画面で <kbd>プレイリストに追加</kbd> を押します。</span><span class="en" lang="en">Add: touch and hold a video, or press <kbd lang="ja">プレイリストに追加</kbd> (Add to playlist) on its detail screen.</span></li>
+  <li><span class="ja">並べ替え、改名、削除: プレイリストを開いて <kbd>編集</kbd> を押します。<kbd>保存</kbd> を押すまで反映されません。</span><span class="en" lang="en">Reorder, rename or delete: open the playlist and press <kbd lang="ja">編集</kbd> (Edit). Nothing changes until you press <kbd lang="ja">保存</kbd> (Save).</span></li>
+</ul>
+<p class="ja">リストから外したり、リストを削除したりしても、動画ファイルは消えません。</p>
+<p class="en" lang="en">Removing a video from a playlist, or deleting the playlist, does not delete any files.</p>
+</section>
+
+<section id="organise">
+<h2><span class="ja">整理と見せ方</span><span class="en" lang="en">Organise and control access</span></h2>
+<p class="ja">管理画面の <kbd>動画</kbd> で、題名、サムネイル、フォルダ分けを変えられます。変わるのはアプリでの見え方だけで、実際のファイルはそのままです。</p>
+<p class="en" lang="en">Change titles, thumbnails and grouping under <kbd lang="ja">動画</kbd> (Videos) in the admin page. Only the appearance in the app changes, not the files.</p>
+<img class="shot" src="assets/img/admin-videos.jpg" width="1400" height="995" loading="lazy" alt="管理画面の動画" data-alt-ja="管理画面の動画" data-alt-en="Videos in the admin page">
+<table>
+  <tr><th scope="row"><span class="ja">題名とサムネイル</span><span class="en" lang="en">Title and thumbnail</span></th><td><span class="ja"><kbd>編集</kbd> で変えます。題名を空欄に戻すと、自動の題名になります</span><span class="en" lang="en">Press <kbd lang="ja">編集</kbd> (Edit). Clear the title to return to the automatic one</span></td></tr>
+  <tr><th scope="row"><span class="ja">フォルダにまとめる</span><span class="en" lang="en">Grouping</span></th><td><span class="ja">動画を選んで <kbd>フォルダに入れる…</kbd>。<kbd>まとめる候補を見る</kbd> で、名前の似た動画をまとめることもできます</span><span class="en" lang="en">Select videos and use <kbd lang="ja">フォルダに入れる…</kbd> (Put in folder), or let <kbd lang="ja">まとめる候補を見る</kbd> (See suggestions) find similar names</span></td></tr>
+  <tr><th scope="row"><span class="ja">端末ごとの制限</span><span class="en" lang="en">Per-device access</span></th><td><span class="ja"><kbd>端末</kbd> で、見せるライブラリを選びます。外すと、その端末では一覧にも検索にも出ません</span><span class="en" lang="en">Under <kbd lang="ja">端末</kbd> (Devices), choose the libraries each device can see. Others do not appear in its lists or search</span></td></tr>
+  <tr><th scope="row"><span class="ja">ホームに出さない</span><span class="en" lang="en">Keep off the home screen</span></th><td><span class="ja"><kbd>ライブラリ</kbd> で「続きを再生」「最近追加」に出さない設定にします</span><span class="en" lang="en">Under <kbd lang="ja">ライブラリ</kbd> (Libraries), exclude a library from Continue and Recently added</span></td></tr>
+</table>
+</section>
+
+<section id="storage">
+<h2><span class="ja">保存先とバックアップ</span><span class="en" lang="en">Storage and backup</span></h2>
+<p class="ja">変換しながら再生するとき、Macに一時ファイルを作ります。再生が終わると消えます。上限は初めは20GBです。管理画面の <kbd>設定</kbd> で、場所と上限を変えられます。外付けのSSDを勧めます。</p>
+<p class="en" lang="en">Videos converted during playback use temporary files on the Mac, removed when playback ends. The limit starts at 20 GB. Change the location and limit under <kbd lang="ja">設定</kbd> (Settings); an external SSD is a good choice.</p>
+<p class="ja">設定、再生位置、プレイリストは次のフォルダにあります。Time Machineなどのバックアップに含めてください。</p>
+<p class="en" lang="en">Settings, playback positions and playlists are in the folder below. Include it in Time Machine or another backup.</p>
+<pre><code>~/Library/Application Support/latent-server/</code></pre>
+</section>
+
+<section id="safety">
+<h2><span class="ja">安全に使うために</span><span class="en" lang="en">Using it safely</span></h2>
+<p class="warn ja">通信は暗号化していません。自宅など、信頼できるネットワークの中で使い、ルーターでポートを開放しないでください。</p>
+<p class="warn en" lang="en">Traffic is not encrypted. Use Latent on a network you trust, such as your home, and do not open a port on your router.</p>
+<p class="ja">管理画面にはパスワードがありません。そのMacを使える人は、誰でも操作できます。</p>
+<p class="en" lang="en">The admin page has no password. Anyone who can use the Mac can change it.</p>
+</section>
+
+<section id="trouble">
+<h2><span class="ja">困ったとき</span><span class="en" lang="en">Troubleshooting</span></h2>
+<table>
+  <tr><th scope="row"><span class="ja">一覧にMacが出ない</span><span class="en" lang="en">The Mac is not listed</span></th><td><span class="ja">同じWi-Fiにつないでいるか確認します。ゲスト用のWi-Fiは別のネットワークとして扱われることがあります。Macと端末の両方で、ローカルネットワークの許可も確かめてください。</span><span class="en" lang="en">Check that both are on the same Wi-Fi; guest networks are often separate. Also check the local network permission on both the Mac and the device.</span></td></tr>
+  <tr><th scope="row"><span class="ja">一覧に出るのにつながらない</span><span class="en" lang="en">Listed, but it will not connect</span></th><td><span class="ja">Macのファイアウォールで、Latentへの接続を許可します。</span><span class="en" lang="en">Allow incoming connections for Latent in the Mac’s firewall.</span></td></tr>
+  <tr><th scope="row"><span class="ja">コードが正しくないと出る</span><span class="en" lang="en">The code is rejected</span></th><td><span class="ja">コードは5分、1台限りです。管理画面で表示し直します。</span><span class="en" lang="en">Codes last five minutes and work once. Show a new one in the admin page.</span></td></tr>
+  <tr><th scope="row"><span class="ja">追加した動画が出ない</span><span class="en" lang="en">A new video is missing</span></th><td><span class="ja">コピーが終わってから1〜2分待ちます。出ないときは、管理画面で <kbd>今すぐスキャン</kbd> を押します。</span><span class="en" lang="en">Wait a minute or two after copying. If it still does not appear, press <kbd lang="ja">今すぐスキャン</kbd> (Scan now) in the admin page.</span></td></tr>
+  <tr><th scope="row"><span class="ja">登録しても0本のまま</span><span class="en" lang="en">A folder shows no videos</span></th><td><span class="ja">外付けドライブなら、リムーバブルボリュームの許可を確かめます。</span><span class="en" lang="en">For an external drive, check the removable volumes permission.</span></td></tr>
+  <tr><th scope="row"><span class="ja">「未接続」と出る</span><span class="en" lang="en">Shown as disconnected</span></th><td><span class="ja">ドライブがつながっているか確認します。つなぎ直すと元に戻ります。</span><span class="en" lang="en">Check that the drive is connected. Everything returns when it is.</span></td></tr>
+  <tr><th scope="row"><span class="ja">初めての動画が、なかなか始まらない</span><span class="en" lang="en">A video is slow to start the first time</span></th><td><span class="ja">大きなMKVなどは、最初に中身を解析します。少し待ってから再試行してください。</span><span class="en" lang="en">Large files such as MKV are analysed first. Wait a little and try again.</span></td></tr>
+  <tr><th scope="row"><span class="ja">再生がたびたび止まる</span><span class="en" lang="en">Playback keeps stopping</span></th><td><span class="ja">Wi-Fiの速度を確かめます。Macは有線での接続を勧めます。</span><span class="en" lang="en">Check your Wi-Fi speed. A wired connection is recommended for the Mac.</span></td></tr>
+  <tr><th scope="row"><span class="ja">同時に再生できる上限と出る</span><span class="en" lang="en">Too many streams</span></th><td><span class="ja">変換しながらの再生には上限があります。ほかの再生を終えてください。</span><span class="en" lang="en">Converted playback is limited. Stop another stream first.</span></td></tr>
+  <tr><th scope="row"><span class="ja">音が出ない</span><span class="en" lang="en">No sound</span></th><td><span class="ja">アプリ内の音量が0になっていないか確かめ、上へスワイプします。端末の音量も確認してください。</span><span class="en" lang="en">The in-app volume may be at zero: swipe up. Check the device volume as well.</span></td></tr>
+</table>
+<p class="ja">解決しないときは、<a href="mailto:anonym.studio.info@gmail.com">anonym.studio.info@gmail.com</a> へ、端末の機種、OSの版、表示されたメッセージを添えてご連絡ください。</p>
+<p class="en" lang="en">Still stuck? Write to <a href="mailto:anonym.studio.info@gmail.com">anonym.studio.info@gmail.com</a> with your device model, OS version and any message shown.</p>
+</section>
+</article>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2027 ANONYM STUDIO</span>
+    <a href="manual.html" data-keep><span class="ja">マニュアル</span><span class="en" lang="en">Manual</span></a>
+    <a href="privacy.html" data-keep><span class="ja">プライバシーポリシー</span><span class="en" lang="en">Privacy Policy</span></a>
+    <a href="../" data-keep>ANONYM STUDIO</a>
+  </div>
+</footer>
+</body>
+</html>

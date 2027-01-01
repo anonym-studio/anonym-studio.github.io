@@ -36,6 +36,8 @@ MIT 以外のライセンスを載せる場合は、欄の説明文「いずれ�
 | MOTONE の版が大きく変わった | `motone/index.html` の映像、版の表記、章の時刻 |
 | C23 の App Store の URL や価格が変わった | `index.html` と `c23/index.html` の App Store ボタン、「状況」「価格」、`.status` |
 | C23 の操作や仕様が変わった | `c23/index.html`、`c23/manual.html`、必要なら `c23/privacy.html` と画面写真 |
+| Latent が公開された、価格が決まった | `index.html` と `latent/index.html` の「状況」、`.status`、ダウンロードのリンク、よくある質問。`latent/manual.html` の冒頭と「Mac の準備」 |
+| Latent の操作や仕様が変わった | `latent/index.html`、`latent/manual.html`、必要なら `latent/privacy.html` と管理画面の写真 |
 | sdedit の正式名称が決まった | `index.html` の名称、リンク、代替テキスト。「名称は仮です」を削除。`assets/img/og.png` |
 | sdedit が正式版になった、対応 OS やライセンスが変わった | `index.html` の sdedit の要点 |
 | sdedit の画面が大きく変わった | `assets/img/sdedit-*.png` を差し替える |
@@ -60,5 +62,6 @@ MIT 以外のライセンスを載せる場合は、欄の説明文「いずれ�
 
 - [ ] <https://anonym-studio.github.io/> が更新されている
 - [ ] <https://anonym-studio.github.io/motone/> と <https://anonym-studio.github.io/motone/privacy.html> が開ける（アプリの申請に使う URL）
+- [ ] <https://anonym-studio.github.io/latent/> と <https://anonym-studio.github.io/latent/privacy.html> が開ける
 - [ ] <https://anonym-studio.github.io/c23/> と <https://anonym-studio.github.io/c23/privacy.html> が開ける
 - [ ] <https://anonym-studio.github.io/sdedit/> が開ける
