@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ポイかご マニュアル</title>
+<meta name="description" content="買い物メモアプリ「ポイかご」の使い方。品の追加、よく買うもの、ウィジェット、Siri、AIからの追加、同期を説明します。">
+<link rel="canonical" href="https://anonym-studio.github.io/poikago/manual.html">
+<meta property="og:title" content="ポイかご マニュアル">
+<meta property="og:description" content="買い物メモアプリ「ポイかご」の使い方。品の追加、よく買うもの、ウィジェット、Siri、AIからの追加、同期を説明します。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://anonym-studio.github.io/poikago/manual.html">
+<meta property="og:image" content="https://anonym-studio.github.io/poikago/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0d6f42">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/touch-icon.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/icon.svg" alt="" width="32" height="32">ポイかご</a>
+    <nav><a href="./#features">できること</a><a href="manual.html" aria-current="page">マニュアル</a><a href="./#support">サポート</a></nav>
+  </div>
+</header>
+<main id="main">
+<div class="doc-head"><div class="wrap"><h1>ポイかご マニュアル</h1><p>版1.0の内容です。アプリの版は「設定」のいちばん下で確かめられます。</p></div></div>
+<div class="wrap manual">
+<nav class="toc" aria-label="目次"><ul>
+<li><a href="#add">品を追加する</a></li><li><a href="#buy">買った品を消す</a></li><li><a href="#usual">よく買うもの</a></li><li><a href="#arrange">並べ替えと編集</a></li><li><a href="#import">まとめて取り込む</a></li><li><a href="#ai">AIから追加</a></li><li><a href="#history">履歴</a></li><li><a href="#widget">ウィジェット</a></li><li><a href="#siri">Siriとコントロール</a></li><li><a href="#settings">設定</a></li><li><a href="#sync">端末の間の同期</a></li><li><a href="#delete">データを消す</a></li><li><a href="#trouble">困ったとき</a></li>
+</ul></nav>
+<article class="prose">
+
+<section id="add"><h2>品を追加する</h2>
+<img class="shot" src="assets/img/input.jpg" width="600" height="1303" alt="品名を入力している画面">
+<ol><li>画面の下の入力欄を押します。</li><li>品名を書いて改行します。</li><li>続けて次の品を書きます。キーボードは開いたままです。</li></ol>
+<p>空欄のまま改行するか、リストを下へ引くと、キーボードが閉じます。</p>
+<p>入力中は、前に買った品が候補に出ます。押すとリストに入ります。</p>
+<h3>数量も一緒に書く</h3>
+<p>品名の後ろに空白か「×」を入れ、数字で始まる数量を書きます。</p>
+<div class="clear"></div>
+<table><tr><th>牛乳 2本</th><td>品名は「牛乳」、数量は「2本」</td></tr><tr><th>卵×2</th><td>品名は「卵」、数量は「2」</td></tr><tr><th>ビール 350ml×6</th><td>品名は「ビール」、数量は「350ml×6」</td></tr><tr><th>牛乳2</th><td>区切りがないので、全体が品名になります</td></tr></table>
+<h3>同じ品を書いたとき</h3>
+<p>すでにリストにある品は増えず、その行が少しの間目立ちます。数量を書いていれば、新しい数量に替わります。全角と半角、ひらがなとカタカナの違いは同じ品とみなします。「卵」と「たまご」は別の品です。</p></section>
+
+<section id="buy"><h2>買った品を消す</h2>
+<img class="shot" src="assets/img/bought.jpg" width="600" height="1303" loading="lazy" alt="購入済みにした直後の画面">
+<p>買った品の行を押します。取り消し線が付き、少したつとリストから消えて履歴に入ります。</p>
+<h3>間違えて押したとき</h3>
+<p>画面の下に5秒間出る <kbd>元に戻す</kbd> を押します。戻せるのは最後の操作だけです。消えた後は「よく買うもの」から戻せます。</p>
+<h3>買わないことにしたとき</h3>
+<p>行を左へスワイプして <kbd>外す</kbd> を押します。購入の記録は付きません。一度も買ったことがない品は、候補にも残らず消えます。</p>
+<div class="clear"></div></section>
+
+<section id="usual"><h2>よく買うもの</h2>
+<p>一度買った品は「よく買うもの」に最大30件並びます。押すとリストに入ります。</p>
+<ul><li>直近3時間に買った品が先頭に来ます。</li><li>その後ろは、よく買う品、最近買った品ほど前に並びます。</li><li>前回の数量は引き継ぎません。メモは残ります。</li><li>見出しを押すと、折りたためます。iPadの広い画面では、リストの右に並びます。</li></ul>
+<h3>候補から消す</h3><p>品を長押しし、<kbd>候補から削除</kbd> を押します。履歴の記録は残ります。</p></section>
+
+<section id="arrange"><h2>並べ替えと編集</h2>
+<table><tr><th>右へスワイプ</th><td>ピン留めします。ピン留めした品は、いつも上に並びます。もう一度スワイプすると外れます。</td></tr><tr><th>左へスワイプ</th><td><kbd>編集</kbd> で、品名、数量、メモを変えられます。</td></tr><tr><th>長押しして動かす</th><td>順番を入れ替えます。ピン留めした品としていない品は、混ぜて並べられません。</td></tr></table></section>
+
+<section id="import"><h2>まとめて取り込む</h2>
+<img class="shot" src="assets/img/import.jpg" width="600" height="1303" loading="lazy" alt="取り込みの確認画面">
+<p>メモやメールにある買い物の一覧を、一度に追加できます。</p>
+<ol><li>品名が並んだ文章をコピーします。</li><li>入力欄の右にある <kbd>貼り付け</kbd> を押し、次の画面で <kbd>ペースト</kbd> を押します。</li><li>追加しない品の選択を外し、右上の <kbd>N件を追加</kbd> を押します。</li></ol>
+<p>ほかのアプリで文字を選び、共有メニューから「ポイかご」を選ぶ方法もあります。</p>
+<ul><li>改行、読点、カンマで品を分けます。</li><li>行頭の記号や番号は取り除きます。</li><li>「☑」や「✅」の付いた行は、最初から選択を外してあります。</li><li>一度に追加できるのは100品までです。</li></ul>
+<div class="clear"></div></section>
+
+<section id="ai"><h2>AIから追加</h2>
+<p>ChatGPT、Claude、Geminiなどに材料を聞き、その答えをリストに入れられます。</p>
+<h3>リンクで追加する</h3>
+<ol><li>ポイかごの「設定」で「AIから追加」を開き、<kbd>指示文をコピー</kbd> を押します。</li><li>AIとの会話に貼り付けて送ります。</li><li>「カレーの材料を教えて」のように頼みます。</li><li>回答に付いた「ポイかごに追加」を押し、中身を確かめて追加します。</li></ol>
+<p>AIの「カスタム指示」などに指示文を保存しておくと、毎回貼り付けずに済みます。</p>
+<p class="note">Webページが開いたときは、「ポイかごで開く」を押してください。リンクの中の品名は、Webサーバーには送られません。</p>
+<h3>指示文を使わずに追加する</h3>
+<p>回答の材料の部分をコピーし、<a href="#import">貼り付けて取り込み</a>ます。</p>
+<p>AIの回答は間違っていることがあります。分量や材料は、追加する前に確かめてください。</p></section>
+
+<section id="history"><h2>履歴</h2>
+<img class="shot" src="assets/img/history.jpg" width="600" height="1303" loading="lazy" alt="履歴の画面。日付ごとに買った品が並んでいる">
+<p>「設定」の「履歴」に、買った品が日付ごとに残ります。ウィジェットでチェックした品も入ります。</p>
+<ul><li>品を押すと、もう一度リストに入ります。記録は消えません。</li><li>上の検索欄で品名を探せます。</li><li>左へスワイプすると、その日の記録を1件だけ削除できます。</li></ul>
+<div class="clear"></div></section>
+
+<section id="widget"><h2>ウィジェット</h2>
+<h3>ホーム画面に置く</h3>
+<ol><li>ホーム画面の何もない所を、アイコンが揺れるまで押し続けます。</li><li>左上の <kbd>編集</kbd> から <kbd>ウィジェットを追加</kbd> を押します。</li><li>「ポイかご」を探し、大きさを選んで追加します。</li></ol>
+<p>丸を押すと、アプリを開かずに購入済みにできます。中と大の大きさでは「＋」から品を追加できます。</p>
+<h3>ロック画面に置く</h3>
+<ol><li>ロック画面を押し続け、<kbd>カスタマイズ</kbd> を押します。</li><li>ロック画面を選び、時計の下の枠を押します。</li><li>「ポイかご」を選んで追加します。</li></ol>
+<p>ロック画面では残りの品を確かめられます。チェックするには、押してアプリを開きます。</p></section>
+
+<section id="siri"><h2>Siriとコントロール</h2>
+<table><tr><th>「牛乳をポイかごに追加」</th><td>前に登録した品を、一言で追加します。</td></tr><tr><th>「ポイかごに追加」</th><td>品名を聞かれるので、続けて答えます。新しい品はこちらを使います。</td></tr><tr><th>「ポイかごで入力」</th><td>入力できる状態でアプリを開きます。</td></tr></table>
+<h3>コントロールセンターに置く</h3>
+<ol><li>画面の右上から下へスワイプして、コントロールセンターを開きます。</li><li>左上の「＋」から <kbd>コントロールを追加</kbd> を押します。</li><li>「買うものを追加」を探して押します。</li></ol></section>
+
+<section id="settings"><h2>設定</h2>
+<p>右上の歯車から開きます。</p>
+<table><tr><th>起動したらすぐ入力</th><td>アプリを開いたときに、キーボードを自動で出します。</td></tr><tr><th>ロック画面に品名を表示</th><td>オフにすると、ロック画面のウィジェットには件数だけを出します。</td></tr><tr><th>iCloud</th><td>同期できる状態かどうかを表示します。</td></tr><tr><th>履歴</th><td>買った品の記録を開きます。</td></tr><tr><th>使い方</th><td>最初の案内の見直しと、ウィジェット、Siri、AIの説明があります。</td></tr></table></section>
+
+<section id="sync"><h2>端末の間の同期</h2>
+<p>同じApple AccountでiCloudにサインインしたiPhoneとiPadの間で、リスト、よく買うもの、履歴がそろいます。ポイかごでの設定は要りません。</p>
+<table><tr><th>利用中</th><td>同期できる状態です。</td></tr><tr><th>サインインしていません</th><td>この端末の中だけで使っています。すべての機能を使えます。</td></tr><tr><th>利用できません</th><td>端末の「設定」で、iCloudの状態を確かめてください。</td></tr><tr><th>同期できていません</th><td>通信の状態と、iCloudの空き容量を確かめてください。</td></tr></table></section>
+
+<section id="delete"><h2>データを消す</h2>
+<table><tr><th>買った記録を1件</th><td>「設定」の「履歴」で、左へスワイプします。</td></tr><tr><th>よく買うものの品</th><td>長押しして <kbd>候補から削除</kbd> を押します。</td></tr><tr><th>すべて</th><td>すべての端末でポイかごを削除し、iPhoneの「設定」にあるiCloudのストレージ管理から、ポイかごのデータを削除します。取り消せません。</td></tr></table></section>
+
+<section id="trouble"><h2>困ったとき</h2>
+<h3>端末の間でリストがそろわない</h3><p>両方の端末で同じApple Accountを使い、「設定」のiCloudが「利用中」か確かめます。数分待ってもそろわないときは、ポイかごを終了して開き直してください。データが消えることがあるので、アプリは削除しないでください。</p>
+<h3>ウィジェットでのチェックが、ほかの端末に届かない</h3><p>チェックした端末でポイかごを開くと届きます。</p>
+<h3>Siriが新しい品を追加できない</h3><p>「ポイかごに追加」と話し、聞かれてから品名を答えてください。</p>
+<h3>AIのリンクを押してもアプリが開かない</h3><p>開いたページの「ポイかごで開く」を押します。それでも開かないときは「品名をコピー」を押し、アプリの <kbd>貼り付け</kbd> から追加してください。</p>
+<h3>解決しないとき</h3><p><a href="mailto:anonym.studio.info@gmail.com">anonym.studio.info@gmail.com</a> へ、端末の機種、iOSの版、起きたことをお送りください。</p></section>
+</article></div>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© 2027 ANONYM STUDIO</span>
+    <a href="./">トップ</a>
+    <a href="manual.html">マニュアル</a>
+    <a href="privacy.html">プライバシーポリシー</a>
+    <a href="/">ANONYM STUDIO</a>
+  </div>
+</footer>
+</body>
+</html>

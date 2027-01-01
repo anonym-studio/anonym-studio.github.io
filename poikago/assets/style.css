@@ -1,0 +1,106 @@
+/* ポイかごの公式サイト。色はアプリの Colors.xcassets とそろえる。 */
+:root {
+  --page: #f7f1dc; --card: #fffdf4; --ink: #1f2a22; --soft: #56625a; --rule: #e0d9bf;
+  --green: #0d6f42; --cream: #fef8e3; --leaf: #cfe6c2; --chip: #e3efd9; --chip-rule: #c4ddb4; --chip-ink: #14532d; --fruit: #ff6b4a;
+  --sans: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", Meiryo, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--page); color: var(--ink); font-family: var(--sans); line-height: 1.85; overflow-wrap: break-word; }
+img { max-width: 100%; height: auto; display: block; }
+h1, h2, h3 { line-height: 1.4; margin: 0; text-wrap: balance; word-break: auto-phrase; }
+p { margin: 0; }
+a { color: var(--green); text-underline-offset: .25em; }
+:focus-visible { outline: 3px solid var(--fruit); outline-offset: 3px; }
+.wrap { width: min(68rem, 100% - 2.5rem); margin-inline: auto; }
+.skip { position: absolute; left: 1rem; top: -4rem; background: var(--card); padding: .5rem 1rem; z-index: 30; }
+.skip:focus { top: .5rem; }
+
+.top { position: sticky; top: 0; z-index: 20; background: var(--green); color: var(--cream); }
+.top .wrap { display: flex; align-items: center; flex-wrap: wrap; gap: .25rem 1.5rem; min-height: 3.75rem; padding-block: .5rem; }
+.top a { color: inherit; text-decoration: none; }
+.top nav a:hover, .top nav a[aria-current] { text-decoration: underline; }
+.brand { display: flex; align-items: center; gap: .6rem; margin-right: auto; font-weight: 800; font-size: 1.125rem; }
+.brand img { width: 2rem; height: 2rem; border: 1px solid rgba(254, 248, 227, .35); border-radius: 24%; }
+.top nav { display: flex; gap: 1.25rem; font-size: .875rem; }
+
+/* 最初の画面: 押すと実がかごへ飛び込む、触れる見本 */
+.hero { background: var(--green); color: var(--cream); padding: clamp(2.5rem, 6vw, 5rem) 0 clamp(3.5rem, 8vw, 6rem); overflow: hidden; }
+.hero .wrap { display: grid; gap: 3rem; align-items: center; }
+.hero h1 { font-size: clamp(2.25rem, 6.4vw, 4.25rem); font-weight: 800; line-height: 1.25; }
+.hero .lead { margin-top: 1.5rem; max-width: 27em; font-size: 1.0625rem; }
+.facts { margin: 2rem 0 0; display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; padding: 0; list-style: none; color: var(--leaf); font-size: .9375rem; }
+.demo { position: relative; width: min(24rem, 100%); margin-inline: auto; background: var(--page); color: var(--ink); border-radius: 2rem; padding: 1.25rem 1rem 1.5rem; }
+.demo-head { display: flex; justify-content: center; align-items: center; gap: .6rem; color: var(--green); font-weight: 800; font-size: 1.25rem; margin-bottom: 1rem; }
+.demo-head svg { width: 2.25rem; height: 2.25rem; }
+.demo ul { list-style: none; margin: 0; padding: 0 1rem; background: var(--card); border-radius: 1.25rem; min-height: 14rem; }
+.demo li + li { border-top: 1px solid var(--rule); }
+.demo li button { display: flex; align-items: center; gap: .9rem; width: 100%; min-height: 3.5rem; padding: 0; background: none; border: 0; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.demo li button::before { content: ""; flex: none; width: 1.4rem; height: 1.4rem; border: 2px solid #6f8f79; border-radius: 50%; }
+.demo li button:hover::before { background: var(--chip); }
+.demo li.done button { text-decoration: line-through; color: var(--soft); }
+.demo li.done button::before { background: var(--green); border-color: var(--green); }
+.demo li span { margin-left: auto; color: var(--soft); }
+.demo .usual { margin-top: 1rem; font-size: .875rem; font-weight: 700; color: var(--soft); }
+.chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .5rem; min-height: 2.75rem; }
+.chips button { min-height: 2.75rem; padding: 0 1rem; background: var(--chip); border: 1px solid var(--chip-rule); border-radius: 2rem; color: var(--chip-ink); font: inherit; cursor: pointer; }
+.chips button::before { content: "＋ "; }
+.fruit { position: fixed; z-index: 40; width: 1.5rem; height: 1.5rem; margin: -.75rem; border-radius: 50%; background: var(--fruit); pointer-events: none; }
+.hint { margin-top: 1rem; text-align: center; font-size: .875rem; color: var(--leaf); }
+
+section { padding: clamp(3rem, 7vw, 5.5rem) 0; }
+section > .wrap > h2 { font-size: clamp(1.625rem, 3.6vw, 2.375rem); font-weight: 800; }
+.row { display: grid; gap: 2rem; align-items: center; margin-top: 3.5rem; }
+.row h3 { font-size: 1.375rem; margin-bottom: .75rem; }
+.row p + p { margin-top: .75rem; }
+.row img { margin-inline: auto; width: min(17rem, 78%); border-radius: 2rem; border: 1px solid var(--rule); }
+.row img.wide { width: 100%; max-width: 30rem; border: 0; border-radius: 2.4rem; }
+.band { background: var(--chip); }
+.cols { display: grid; gap: 2rem 2.5rem; margin-top: 2.25rem; }
+.cols h3 { font-size: 1.125rem; margin-bottom: .4rem; color: var(--chip-ink); }
+table { width: 100%; border-collapse: collapse; margin-top: 1.25rem; }
+th, td { text-align: left; vertical-align: top; padding: .75rem .5rem .75rem 0; border-top: 1px solid var(--rule); }
+th { width: 9.5rem; font-weight: 700; }
+.faq { margin-top: 2rem; border-top: 1px solid var(--rule); }
+.faq details { border-bottom: 1px solid var(--rule); }
+.faq summary { padding: 1rem 0; font-weight: 700; cursor: pointer; }
+.faq details > p, .faq details > ul { padding: 0 0 1.25rem; margin: 0; max-width: 42em; }
+.mail { font-size: clamp(1.125rem, 3.6vw, 1.75rem); font-weight: 800; margin-top: 1rem; }
+
+/* 文書ページ */
+.doc-head { background: var(--green); color: var(--cream); padding: clamp(2rem, 5vw, 3.5rem) 0; }
+.doc-head h1 { font-size: clamp(1.75rem, 4.4vw, 2.75rem); }
+.doc-head p { margin-top: .75rem; color: var(--leaf); }
+.prose { max-width: 46rem; padding: 1rem 0 5rem; }
+.prose section { padding: 2.5rem 0 0; }
+.prose h2 { font-size: 1.625rem; margin-top: 1rem; }
+.prose h3 { font-size: 1.125rem; margin: 2rem 0 .5rem; }
+.prose p + p { margin-top: .75rem; }
+.prose ul, .prose ol { margin: .75rem 0; padding-left: 1.5em; }
+.prose .shot { float: right; width: min(13rem, 42%); margin: .5rem 0 1.5rem 1.75rem; border-radius: 1.25rem; border: 1px solid var(--rule); }
+.clear { clear: both; }
+.note { margin: 1rem 0; padding: .9rem 1.1rem; background: var(--chip); border-radius: .75rem; }
+kbd { font: inherit; font-weight: 700; background: var(--card); border: 1px solid var(--rule); border-radius: .4rem; padding: .05rem .45rem; white-space: nowrap; }
+pre { white-space: pre-wrap; background: var(--card); border: 1px solid var(--rule); border-radius: .75rem; padding: 1rem; font: .875rem/1.8 var(--sans); }
+.toc { padding-top: 2rem; font-size: .9375rem; }
+.toc ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; }
+
+footer { border-top: 1px solid var(--rule); padding: 1.75rem 0; font-size: .8125rem; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
+footer span { margin-right: auto; }
+
+@media (min-width: 52rem) {
+  .hero .wrap { grid-template-columns: 1.15fr 1fr; }
+  .row { grid-template-columns: 1fr 1fr; gap: 4rem; }
+  .row:nth-of-type(even) > :first-child { order: 2; }
+  .cols { grid-template-columns: 1fr 1fr; }
+  .manual { display: grid; grid-template-columns: 11rem 1fr; gap: 3rem; }
+  .toc { position: sticky; top: 4.5rem; align-self: start; padding-top: 4rem; }
+  .toc ul { flex-direction: column; }
+}
+@media (max-width: 34rem) {
+  th, td { display: block; width: auto; padding-right: 0; }
+  td { border-top: 0; padding-top: 0; }
+  .prose .shot { float: none; width: min(15rem, 80%); margin: 1.25rem auto; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

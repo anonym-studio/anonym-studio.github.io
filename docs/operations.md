@@ -41,6 +41,8 @@ MIT 以外のライセンスを載せる場合は、欄の説明文「いずれ�
 | sdedit の正式名称が決まった | `index.html` の名称、リンク、代替テキスト。「名称は仮です」を削除。`assets/img/og.png` |
 | sdedit が正式版になった、対応 OS やライセンスが変わった | `index.html` の sdedit の要点 |
 | sdedit の画面が大きく変わった | `assets/img/sdedit-*.png` を差し替える |
+| ポイかごが公開された | `index.html` と `poikago/index.html` の「状況」、App Store のリンク |
+| ポイかごの操作や仕様が変わった | `poikago/index.html`、`poikago/manual.html`、必要なら `poikago/privacy.html` と画面写真 |
 | CastMatrix の対象、提供形態、URL が変わった | `index.html` の CastMatrix の帯 |
 | EMITTER の操作、対応環境、見た目が変わった | `index.html` の EMITTER の帯、`assets/img/emitter-video.jpg`、YouTube の動画 |
 | VOLDZ の操作、対応環境、URL、見た目が変わった | `index.html` の VOLDZ の帯、`assets/img/voldz-video.jpg`、YouTube の動画。原稿は voldz リポジトリの `docs/site/` |
@@ -64,4 +66,5 @@ MIT 以外のライセンスを載せる場合は、欄の説明文「いずれ�
 - [ ] <https://anonym-studio.github.io/motone/> と <https://anonym-studio.github.io/motone/privacy.html> が開ける（アプリの申請に使う URL）
 - [ ] <https://anonym-studio.github.io/latent/> と <https://anonym-studio.github.io/latent/privacy.html> が開ける
 - [ ] <https://anonym-studio.github.io/c23/> と <https://anonym-studio.github.io/c23/privacy.html> が開ける
+- [ ] <https://anonym-studio.github.io/poikago/>、`/poikago/#support`、<https://anonym-studio.github.io/poikago/privacy.html> が開ける（アプリの申請に使う URL）
 - [ ] <https://anonym-studio.github.io/sdedit/> が開ける

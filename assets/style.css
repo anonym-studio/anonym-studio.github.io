@@ -18,6 +18,8 @@
   --emitter-accent: #a9d8ec;
   --voldz: #2a100a;
   --voldz-accent: #ff6b7d;
+  --poikago: #0d6f42;
+  --poikago-accent: #fef8e3;
   --castmatrix: #10223a;
   --castmatrix-accent: #22d3ee;
   --sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", Meiryo, sans-serif;
@@ -69,6 +71,7 @@ html:not(.js) .lang { display: none; }
 .work-c23 a { background: var(--c23); color: var(--c23-accent); }
 .work-emitter a { background: var(--emitter); color: var(--emitter-accent); }
 .work-voldz a { background: var(--voldz); color: var(--voldz-accent); }
+.work-poikago a { background: var(--poikago); color: var(--poikago-accent); }
 .work-castmatrix a { background: var(--castmatrix); color: var(--castmatrix-accent); }
 .works a:focus-visible { outline-color: var(--ink); }
 /* 選んでいる作品の色が、ワードマークの O に入る。 */
@@ -78,6 +81,7 @@ html:not(.js) .lang { display: none; }
 .hero:has(.work-c23:hover, .work-c23:focus-within) .hole { fill: var(--c23-accent); }
 .hero:has(.work-emitter:hover, .work-emitter:focus-within) .hole { fill: var(--emitter-accent); }
 .hero:has(.work-voldz:hover, .work-voldz:focus-within) .hole { fill: var(--voldz-accent); }
+.hero:has(.work-poikago:hover, .work-poikago:focus-within) .hole { fill: var(--poikago); }
 .hero:has(.work-castmatrix:hover, .work-castmatrix:focus-within) .hole { fill: var(--castmatrix-accent); }
 
 /* スタジオ紹介の動画。地の色が同じなので、枠を付けずに画面の幅で置く */
@@ -127,6 +131,9 @@ html:not(.js) .lang { display: none; }
 
 .product.voldz { background: var(--voldz); color: #ffefe6; --soft: #cfa595; --rule: rgba(255, 180, 140, .22); --accent: var(--voldz-accent); --on-accent: #2a0a10; }
 .voldz .name { color: var(--voldz-accent); letter-spacing: .08em; }
+
+.product.poikago { background: var(--poikago); color: var(--poikago-accent); --soft: #cfe6c2; --rule: rgba(254, 248, 227, .24); --accent: var(--poikago-accent); --on-accent: #0d4f30; }
+.poikago .name img { border-radius: 23%; border: 1px solid var(--rule); }
 
 .product.castmatrix { background: var(--castmatrix); color: #eef4fb; --soft: #a9bbd1; --rule: rgba(238, 244, 251, .18); --accent: var(--castmatrix-accent); --on-accent: #06202a; }
 .art img { width: 100%; }
