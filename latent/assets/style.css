@@ -87,6 +87,19 @@ section.block h2 { font-size: clamp(1.5rem, 3vw, 2.125rem); margin-bottom: 1rem;
 .steps p { margin: 0; color: var(--dim); }
 
 .watch { background: var(--raise); }
+/* 構成図: Mac から線が出て、2つのアプリに届く */
+.system { display: grid; align-items: center; }
+.clients { display: grid; gap: 1.25rem; }
+.app { background: var(--ground); border-radius: .75rem; padding: 1.5rem; }
+.app .role { margin: 0; font-size: .8125rem; font-weight: 700; color: var(--peach); }
+.app.server .role { color: var(--lilac); }
+.app h3 { font-size: 1.25rem; }
+.app ul { margin: .75rem 0; padding-left: 1.2em; }
+.app li { margin: .25rem 0; }
+.app .env { margin: 0; font-size: .875rem; color: var(--dim); }
+.wire { position: relative; margin: 0; padding: 1.25rem 0 1.25rem 3rem; font-size: .8125rem; color: var(--dim); }
+.wire::before { content: ""; position: absolute; left: 1.75rem; top: 0; bottom: 0; width: 6px; background: linear-gradient(var(--lilac), var(--coral), var(--peach)); }
+
 .features { display: grid; gap: 2.5rem 4rem; }
 .features h3 { font-size: 1.1875rem; margin-bottom: .35rem; }
 .features p { margin: 0; color: var(--dim); max-width: 34em; }
@@ -147,6 +160,10 @@ footer .wrap > :first-child { margin-right: auto; }
 @media (min-width: 56rem) {
   .hero .wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 4rem; }
   .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .system { grid-template-columns: minmax(0, 1fr) 9rem minmax(0, 1fr); }
+  .clients { border-left: 6px solid var(--peach); padding-left: 1.25rem; }
+  .wire { padding: 0 0 2.25rem; text-align: center; }
+  .wire::before { left: 0; right: 0; width: auto; top: auto; bottom: calc(50% - 3px); height: 6px; background: linear-gradient(90deg, var(--lilac), var(--coral), var(--peach)); }
   .features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .admin-grid { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 4rem; }
   .support-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 4rem; }
